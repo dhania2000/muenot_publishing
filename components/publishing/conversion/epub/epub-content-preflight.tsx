@@ -49,4 +49,3 @@ export function EpubContentPreflight({project,requestId,actorScope,onDirtyChange
  {message&&<p role="status" className="rounded border p-3 text-sm">{message}</p>}<details><summary className="cursor-pointer text-sm">Source correction history</summary>{data.history.map((h:any)=><p className="text-xs" key={h.version}>Version {h.version} · actor {h.actorId} · {h.action.action} · {h.action.evidence} · SHA {h.sha256}</p>)}</details></section>
 
 }
-

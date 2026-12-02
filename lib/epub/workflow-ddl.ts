@@ -1,0 +1,6 @@
+import {WORKFLOW_NOTICES_DDL} from './workflow-notices-ddl'
+export const EPUB_WORKFLOW_DDL=[
+ WORKFLOW_NOTICES_DDL,
+ `CREATE TABLE IF NOT EXISTS conversion_workflow_versions (tenant_id BIGINT UNSIGNED NOT NULL,project_id CHAR(36) NOT NULL,project_revision INT UNSIGNED NOT NULL,version INT UNSIGNED NOT NULL,state_json JSON NOT NULL,state_sha256 CHAR(64) NOT NULL,parent_sha256 CHAR(64) NULL,action_json JSON NOT NULL,action_sha256 CHAR(64) NOT NULL,actor_id BIGINT UNSIGNED NOT NULL,created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,PRIMARY KEY(tenant_id,project_id,project_revision,version),KEY workflow_actor(tenant_id,actor_id,created_at)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4`,
+ `CREATE TABLE IF NOT EXISTS conversion_order_versions (tenant_id BIGINT UNSIGNED NOT NULL,id CHAR(36) NOT NULL,version INT UNSIGNED NOT NULL,owner_id BIGINT UNSIGNED NOT NULL,name VARCHAR(160) NOT NULL,books_json JSON NOT NULL,state_sha256 CHAR(64) NOT NULL,parent_sha256 CHAR(64) NULL,actor_id BIGINT UNSIGNED NOT NULL,created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,PRIMARY KEY(tenant_id,id,version),KEY workflow_orders(tenant_id,owner_id,created_at)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4`,
+] as const

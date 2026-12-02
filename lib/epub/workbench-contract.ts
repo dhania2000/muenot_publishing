@@ -1,3 +1,4 @@
+import {parseWorkflowCommand,type WorkflowCommand} from './workflow-action'
 import {parseEpubDraft,type EpubDraft,type EpubSelection} from "./intake-plan"
 import {parseEpubConfiguration,type EpubConfiguration} from "./configuration"
 export const PROJECT_ID=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
@@ -6,6 +7,7 @@ export type WorkbenchActor={userId:number;role:string}
 const object=(v:unknown):v is Record<string,any>=>!!v&&typeof v==="object"&&!Array.isArray(v)
 const text=(v:unknown,max:number)=>typeof v==="string"&&v.trim().length>0&&v.length<=max&&v.isWellFormed()&&!/[\x00-\x08\x0b\x0c\x0e-\x1f]/.test(v)
 export type WorkbenchAction=
+ |{action:"workflow";expectedRevision:number;expectedWorkflowVersion:number;expectedSha256:string;expectedEvidenceSha256:string;requestId:string;command:WorkflowCommand}
  |{action:"preflight";expectedRevision:number}
  |{action:"settings";expectedRevision:number;plan:EpubDraft}
  |{action:"comment";expectedRevision:number;message:string;parentId:number|null;anchorKind:"project"|"issue"|"chapter";anchorRef:string}
@@ -13,8 +15,9 @@ export type WorkbenchAction=
  |{action:"assign";expectedRevision:number;assigneeId:number|null;expectedAssigneeId:number|null}
 export function parseWorkbenchAction(v:unknown):WorkbenchAction|null{
  if(!object(v)||!Number.isSafeInteger(v.expectedRevision)||v.expectedRevision<1||v.expectedRevision>1_000_000)return null
- const allowed:Record<string,string[]>={preflight:[],settings:["plan"],comment:["message","parentId","anchorKind","anchorRef"],decision:["kind","outputId","note","manualReviewed"],assign:["assigneeId","expectedAssigneeId"]}
+ const allowed:Record<string,string[]>={workflow:["expectedWorkflowVersion","expectedSha256","expectedEvidenceSha256","requestId","command"],preflight:[],settings:["plan"],comment:["message","parentId","anchorKind","anchorRef"],decision:["kind","outputId","note","manualReviewed"],assign:["assigneeId","expectedAssigneeId"]}
  if(typeof v.action!=="string"||!Object.hasOwn(allowed,v.action)||Object.keys(v).some(k=>!["action","expectedRevision",...allowed[v.action]].includes(k)))return null
+ if(v.action==="workflow"){const command=parseWorkflowCommand(v.command);return command&&Number.isSafeInteger(v.expectedWorkflowVersion)&&v.expectedWorkflowVersion>=0&&v.expectedWorkflowVersion<201&&typeof v.expectedSha256==="string"&&/^[a-f0-9]{64}$/.test(v.expectedSha256)&&typeof v.expectedEvidenceSha256==="string"&&/^[a-f0-9]{64}$/.test(v.expectedEvidenceSha256)&&typeof v.requestId==="string"&&PROJECT_ID.test(v.requestId)?{action:"workflow",expectedRevision:v.expectedRevision,expectedWorkflowVersion:v.expectedWorkflowVersion,expectedSha256:v.expectedSha256,expectedEvidenceSha256:v.expectedEvidenceSha256,requestId:v.requestId,command}:null}
  if(v.action==="preflight")return {action:"preflight",expectedRevision:v.expectedRevision}
  if(v.action==="settings"){const plan=parseEpubDraft(v.plan);return plan&&plan.title.trim()?{action:v.action,expectedRevision:v.expectedRevision,plan}:null}
  if(v.action==="comment"&&text(v.message,4000)&&["project","issue","chapter"].includes(v.anchorKind)&&typeof v.anchorRef==="string"&&v.anchorRef.length<=160&&/^[A-Za-z0-9:_-]*$/.test(v.anchorRef)&&(v.parentId===null||Number.isSafeInteger(v.parentId)&&v.parentId>0))return {...v,message:v.message.trim()} as WorkbenchAction
