@@ -1,0 +1,190 @@
+{
+  "verifiedOn": "2026-12-02",
+  "realValidator": {
+    "version": "5.3.0",
+    "jarSha256": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+    "java": "Eclipse Adoptium 17.0.20.101",
+    "harness": "test/publishing/epub-package-conformance.test.ts",
+    "executedTests": 4,
+    "passed": 4,
+    "brokenOpfSpineRejected": true
+  },
+  "fullRegression": {
+    "passed": 1876,
+    "failed": 0,
+    "optInSkipped": 8,
+    "passingFiles": 196,
+    "skippedFiles": 5
+  },
+  "sourceCataloguePreserved": true,
+  "nativeAt": "unverified",
+  "fixtures": [
+    {
+      "fixture": "epub-generated-validation-2.0.1.epub",
+      "sha256": "63a2d73b3c5feafa67fb66ff28df2d0bb8d5fc44eabb03e8c08361c3fd8d18a8",
+      "bytes": 2356,
+      "entries": 6,
+      "firstEntry": "mimetype",
+      "firstEntryStored": true,
+      "mimetypeExact": true,
+      "opfVersion": "2.0",
+      "spine": [
+        {
+          "idref": "res1"
+        }
+      ],
+      "manifestResources": [
+        {
+          "id": "res0",
+          "href": "styles/book.css",
+          "media-type": "text/css"
+        },
+        {
+          "id": "res1",
+          "href": "text/b_38b5a82d7f442f40c013402d.xhtml",
+          "media-type": "application/xhtml+xml"
+        },
+        {
+          "id": "res2",
+          "href": "toc.ncx",
+          "media-type": "application/x-dtbncx+xml"
+        }
+      ],
+      "realEpubCheck": "passed",
+      "referenceReader": "unverified"
+    },
+    {
+      "fixture": "epub-generated-validation-3.3.epub",
+      "sha256": "5567e35bf022111ab435569949728e1d68e844c6672dd44e631731652eb69ce9",
+      "bytes": 2352,
+      "entries": 6,
+      "firstEntry": "mimetype",
+      "firstEntryStored": true,
+      "mimetypeExact": true,
+      "opfVersion": "3.0",
+      "spine": [
+        {
+          "idref": "res2"
+        }
+      ],
+      "manifestResources": [
+        {
+          "id": "res0",
+          "href": "nav.xhtml",
+          "media-type": "application/xhtml+xml",
+          "properties": "nav"
+        },
+        {
+          "id": "res1",
+          "href": "styles/book.css",
+          "media-type": "text/css"
+        },
+        {
+          "id": "res2",
+          "href": "text/b_38b5a82d7f442f40c013402d.xhtml",
+          "media-type": "application/xhtml+xml"
+        }
+      ],
+      "realEpubCheck": "passed",
+      "referenceReader": "unverified"
+    },
+    {
+      "fixture": "epub-generated-complex-2.0.1.epub",
+      "sha256": "458e0ffcefbde63deb2f2fc2ec8c3755bffa8df8e6c4dd9123b1db963a8a844e",
+      "bytes": 3468,
+      "entries": 8,
+      "firstEntry": "mimetype",
+      "firstEntryStored": true,
+      "mimetypeExact": true,
+      "opfVersion": "2.0",
+      "spine": [
+        {
+          "idref": "res3"
+        },
+        {
+          "idref": "res2",
+          "linear": "no"
+        }
+      ],
+      "manifestResources": [
+        {
+          "id": "res0",
+          "href": "assets/b_1bc98e123cb500e30d008acd.png",
+          "media-type": "image/png"
+        },
+        {
+          "id": "res1",
+          "href": "styles/book.css",
+          "media-type": "text/css"
+        },
+        {
+          "id": "res2",
+          "href": "text/b_35946ad5ff508cbac0be3e8a.xhtml",
+          "media-type": "application/xhtml+xml"
+        },
+        {
+          "id": "res3",
+          "href": "text/b_df43f63ba760f48355bc3667.xhtml",
+          "media-type": "application/xhtml+xml"
+        },
+        {
+          "id": "res4",
+          "href": "toc.ncx",
+          "media-type": "application/x-dtbncx+xml"
+        }
+      ],
+      "realEpubCheck": "passed",
+      "referenceReader": "unverified"
+    },
+    {
+      "fixture": "epub-generated-complex-3.3.epub",
+      "sha256": "3611f432dc722b3cb5f2455d91f1351cbc0dad4e0f4f3daf6819b9e9316348c0",
+      "bytes": 3809,
+      "entries": 8,
+      "firstEntry": "mimetype",
+      "firstEntryStored": true,
+      "mimetypeExact": true,
+      "opfVersion": "3.0",
+      "spine": [
+        {
+          "idref": "res4"
+        },
+        {
+          "idref": "res3",
+          "linear": "no"
+        }
+      ],
+      "manifestResources": [
+        {
+          "id": "res0",
+          "href": "assets/b_1bc98e123cb500e30d008acd.png",
+          "media-type": "image/png"
+        },
+        {
+          "id": "res1",
+          "href": "nav.xhtml",
+          "media-type": "application/xhtml+xml",
+          "properties": "nav"
+        },
+        {
+          "id": "res2",
+          "href": "styles/book.css",
+          "media-type": "text/css"
+        },
+        {
+          "id": "res3",
+          "href": "text/b_35946ad5ff508cbac0be3e8a.xhtml",
+          "media-type": "application/xhtml+xml",
+          "properties": "mathml"
+        },
+        {
+          "id": "res4",
+          "href": "text/b_df43f63ba760f48355bc3667.xhtml",
+          "media-type": "application/xhtml+xml"
+        }
+      ],
+      "realEpubCheck": "passed",
+      "referenceReader": "unverified"
+    }
+  ]
+}

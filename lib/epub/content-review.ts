@@ -1,12 +1,15 @@
+import {semanticFromInputs,type SemanticBook} from './semantic-book'
+import {applySemanticEdit,parseSemanticEdit,type SemanticEdit} from './semantic-edit'
 import type {NormalizedInput,InputNode} from './input-contract'
 import {analyzeContentPreflight,inputNodes,type PreflightAnalysis} from './content-preflight'
 import type {EpubDraft} from './intake-plan'
 export type ContentCorrection={kind:'text'|'heading'|'language'|'order'|'caption'|'reference'|'transcription';sourceName:string;nodeId:string;value:string}
-export type ContentReviewAction={action:'correct';correction:ContentCorrection;evidence:string}|{action:'assess';issueId:string;evidence:string}
-export type ReviewedContent={documents:NormalizedInput[];analysis:PreflightAnalysis;decisions:{issueId:string;evidence:string;actorId:number}[];aiHints?:{baseSha256:string;model:string;provider:string;promptVersion:string;promptSha256:string;hints:{sourceName:string;nodeId:string;classification:string;confidence:number;humanApprovalRequired:true}[]}[]}
+export type ContentReviewAction={action:'semantic';edit:SemanticEdit;evidence:string}|{action:'correct';correction:ContentCorrection;evidence:string}|{action:'assess';issueId:string;evidence:string}
+export type ReviewedContent={semanticBook?:SemanticBook;documents:NormalizedInput[];analysis:PreflightAnalysis;decisions:{issueId:string;evidence:string;actorId:number}[];aiHints?:{baseSha256:string;model:string;provider:string;promptVersion:string;promptSha256:string;hints:{sourceName:string;nodeId:string;classification:string;confidence:number;humanApprovalRequired:true}[]}[]}
 export function parseContentReviewAction(r:any):ContentReviewAction|null{
  const text=(s:any,n:number)=>typeof s==='string'&&s.length<=n&&s.isWellFormed()&&!/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/.test(s)
  if(!r||typeof r!=='object'||Array.isArray(r)||!text(r.evidence,1000)||r.evidence.trim().length<20)return null
+ if(r.action==='semantic'&&Object.keys(r).sort().join()==='action,edit,evidence'&&parseSemanticEdit(r.edit))return r
  if(r.action==='assess'&&Object.keys(r).sort().join()==='action,evidence,issueId'&&text(r.issueId,2000))return r
  const c=r.correction
  if(r.action==='correct'&&Object.keys(r).sort().join()==='action,correction,evidence'&&c&&typeof c==='object'&&!Array.isArray(c)&&Object.keys(c).sort().join()==='kind,nodeId,sourceName,value'&&['text','heading','language','order','caption','reference','transcription'].includes(c.kind)&&text(c.sourceName,255)&&/^n_[a-f0-9]{24}$|^review_n_[a-f0-9]{24}$/.test(c.nodeId)&&text(c.value,16000))return r
@@ -16,7 +19,8 @@ export function parseContentReviewAction(r:any):ContentReviewAction|null{
 export function applyContentReview(prior:ReviewedContent,action:ContentReviewAction,actorId:number,policy:unknown,plan?:EpubDraft):ReviewedContent{
  if(!parseContentReviewAction(action))throw Error('INVALID_CONTENT_CORRECTION')
  const documents=structuredClone(prior.documents);let decisions=structuredClone(prior.decisions)
- if(action.action==='correct'){
+ if(action.action==='semantic'){if(!plan)throw Error('SEMANTIC_PLAN_REQUIRED');const semanticBook=applySemanticEdit(prior.semanticBook??semanticFromInputs(prior.documents,plan),action.edit,actorId,new Date().toISOString());return {...structuredClone(prior),semanticBook}}
+ if(action.action==='correct'){if(prior.semanticBook)throw Error('SEMANTIC_EDITOR_ACTIVE');
   const c=action.correction,d=documents.find(d=>d.sourceName===c.sourceName),all=d?(()=>{const visit=(nodes:InputNode[]):InputNode[]=>nodes.filter(n=>!n.attributes.editorialOnly).flatMap(n=>[n,...visit(n.children)]);return visit(d.nodes)})():[],n=all.find(n=>n.id===c.nodeId);if(!n||!d||n.attributes.editorialOnly)throw Error('CONTENT_NODE_UNAVAILABLE')
   const a=n.attributes
   if(c.kind==='text'){if(n.children.length||n.text.length>16000||['image','audio','video'].includes(n.kind)||!c.value.trim())throw Error('CONTENT_LEAF_REQUIRED');a.originalText??=n.text;n.text=c.value;a.humanCorrected=true}
@@ -36,5 +40,5 @@ export function applyContentReview(prior:ReviewedContent,action:ContentReviewAct
   decisions=decisions.filter(d=>d.issueId!==action.issueId);decisions.push({issueId:action.issueId,evidence:action.evidence,actorId})
  }
  const analysis=analyzeContentPreflight(documents,policy,plan),unresolved=analysis.issues.filter(i=>i.blocking&&!decisions.some(d=>d.issueId===i.id)).length
- return {documents,analysis:{...analysis,status:unresolved?'blocked':'extracted_for_review'},decisions}
+ return {...(prior.semanticBook?{semanticBook:structuredClone(prior.semanticBook)}:{}),documents,analysis:{...analysis,status:unresolved?'blocked':'extracted_for_review'},decisions}
 }
