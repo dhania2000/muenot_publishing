@@ -19,3 +19,10 @@ npx vitest run test/publishing/epub-package-conformance.test.ts --maxWorkers=1
 The four cases cover actual supported 2.0.1/3.3 simple packages, intentionally invalid OPF/spine rejection and complex two-chapter packages. Ordinary full-suite runs skip these four when Java/tool paths are absent. Local evidence used Java 17 and Node 24.22.1 on Windows; the hosting Node 22 runtime, database migration and server tool installation remain unverified.
 
 Generated files enter existing private output storage with **scan pending**. Actual malware/security clearance, current output-specific guideline checks, independent QA/editorial decisions, native/reader checks and authorized delivery remain separate gates. A structurally valid EPUB does not imply universal reader support or accessibility certification.
+
+
+## Phase 10–11 extension
+
+Stable reflowable/fixed/mixed output remains pinned to 5.3.0. Optional candidate roll requires saved candidate/roll acknowledgments, `EPUB_EXPERIMENTAL_34_BUILD_ENABLED=true` and absolute `EPUBCHECK_CANDIDATE_JAR` pointing to the official complete 5.4.0 distribution. Its JAR SHA-256 is `2146665a124998dc6c908010ffe0d09dc4f4c8014f2c8fd6a1aa11f64c40ac93`. The existing absolute Java path is reused. Missing or mismatched candidate tools are unavailable. No hosting flag/tool was installed or enabled during this delivery.
+
+The expanded real harness additionally runs `test/publishing/epub-layout-conformance.test.ts` with `--maxWorkers=1`. Source geometry and canvas overlays remain diagnostic; `layout_visual` and `layout_reader` reports are separately required for fixed/mixed/roll output approval. Native-reader evidence is not created by the package builder. New design fields use the existing versioned JSON model and QA tables; there is no new schema migration in this batch.

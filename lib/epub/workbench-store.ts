@@ -1,3 +1,4 @@
+import {requiredOutputQa} from './layout-output-gates'
 import {WORKFLOW_ACTOR_ACCESS_SQL} from './workflow-access'
 import {EPUB_WORKFLOW_DDL} from './workflow-ddl'
 import {resolveGuidelineSnapshot} from "./guideline-profile-store"
@@ -121,7 +122,7 @@ export async function mutateWorkbench(id:string,input:WorkbenchAction,actor:Work
   if(input.kind!=="request_changes"){
    if(!["in_review","approved"].includes(p.status))fail(409,"PROJECT_NOT_REVIEWABLE","This project has not reached output review.")
    if(!output||output.scan_status!=="clean")fail(409,"OUTPUT_UNAVAILABLE","A security-cleared output is required before approval.")
-   const reports=await readReports(id,conn);for(const tool of ["epubcheck","ace"]){const latest=reports.find(r=>r.outputId===output.id&&r.tool===tool);if(!latest||latest.status!=="passed"||!latest.matchesOutput||latest.findings.some((f:any)=>f.severity==="error"&&!f.resolved))fail(409,"QA_REQUIRED","Current EPUBCheck and accessibility reports are required; automated checks do not replace manual review.")}
+   const reports=await readReports(id,conn);for(const tool of requiredOutputQa(output.rendition_json)){const latest=reports.find(r=>r.outputId===output.id&&r.tool===tool);if(!latest||latest.status!=="passed"||!latest.matchesOutput||latest.findings.some((f:any)=>f.severity==="error"&&!f.resolved))fail(409,"QA_REQUIRED","Current EPUBCheck and accessibility reports are required; automated checks do not replace manual review.")}
    if(input.kind==="internal_approve"&&(actor.role!=="admin"||actor.userId===Number(output.created_by)||!input.manualReviewed))fail(403,"INDEPENDENT_REVIEW_REQUIRED","An independent authorized reviewer must confirm manual review.")
    if(input.kind==="owner_accept"){
     if(Number(p.created_by)!==actor.userId)fail(403,"FORBIDDEN","Only the project owner can record owner acceptance.")

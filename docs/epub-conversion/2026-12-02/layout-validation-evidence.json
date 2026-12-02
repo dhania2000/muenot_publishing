@@ -1,0 +1,156 @@
+{
+  "verifiedOn": "2026-12-02",
+  "buildVersion": "2026.12.02.2",
+  "fullRegression": {
+    "passed": 1904,
+    "failed": 0,
+    "skipped": 19,
+    "passingFiles": 201,
+    "skippedFiles": 6
+  },
+  "realConformance": {
+    "passed": 15,
+    "failed": 0,
+    "oldUnrelatedOptInSkipped": 4
+  },
+  "nativeReader": "unverified",
+  "sourceCatalogueUnchanged": true,
+  "fixtures": [
+    {
+      "fixture": "epub-phase11-fixed.epub",
+      "layout": "fixed",
+      "sha256": "4b144bde8f9d75564cc0f217b56b32e769cbb81f4b204b186c50ee784e7a8fff",
+      "bytes": 4471,
+      "validator": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "4b144bde8f9d75564cc0f217b56b32e769cbb81f4b204b186c50ee784e7a8fff",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "opf": "<?xml version=\"1.0\" encoding=\"utf-8\"?><package xmlns=\"http://www.idpf.org/2007/opf\" unique-identifier=\"pub-id\" version=\"3.0\"><metadata xmlns:dc=\"http://purl.org/dc/elements/1.1/\"><dc:identifier id=\"pub-id\">urn:uuid:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa</dc:identifier><dc:title>Measured fixed/mixed fixture</dc:title><dc:language>en</dc:language><meta property=\"rendition:layout\">pre-paginated</meta><meta property=\"rendition:spread\">auto</meta><meta property=\"dcterms:modified\">2026-12-02T00:00:00Z</meta></metadata><manifest><item id=\"res0\" href=\"nav.xhtml\" media-type=\"application/xhtml+xml\" properties=\"nav\"/><item id=\"res1\" href=\"styles/book.css\" media-type=\"text/css\"/><item id=\"res2\" href=\"text/b_222d024646a257e12cecc0dd.xhtml\" media-type=\"application/xhtml+xml\"/><item id=\"res3\" href=\"text/b_58bdc70269798bcabb28b6da.xhtml\" media-type=\"application/xhtml+xml\"/><item id=\"res4\" href=\"text/b_68b0cf76f5195f600c965bcc.xhtml\" media-type=\"application/xhtml+xml\"/></manifest><spine><itemref idref=\"res2\" properties=\"rendition:page-spread-center\"/><itemref idref=\"res3\" properties=\"page-spread-left\"/><itemref idref=\"res4\" properties=\"page-spread-right\"/></spine></package>"
+    },
+    {
+      "fixture": "epub-phase11-mixed.epub",
+      "layout": "mixed",
+      "sha256": "5dacae6fafaa03f4b130cfec727215416d5718109dc336418045016209d8d61f",
+      "bytes": 4327,
+      "validator": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "5dacae6fafaa03f4b130cfec727215416d5718109dc336418045016209d8d61f",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "opf": "<?xml version=\"1.0\" encoding=\"utf-8\"?><package xmlns=\"http://www.idpf.org/2007/opf\" unique-identifier=\"pub-id\" version=\"3.0\"><metadata xmlns:dc=\"http://purl.org/dc/elements/1.1/\"><dc:identifier id=\"pub-id\">urn:uuid:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa</dc:identifier><dc:title>Measured fixed/mixed fixture</dc:title><dc:language>en</dc:language><meta property=\"rendition:layout\">reflowable</meta><meta property=\"rendition:spread\">auto</meta><meta property=\"dcterms:modified\">2026-12-02T00:00:00Z</meta></metadata><manifest><item id=\"res0\" href=\"nav.xhtml\" media-type=\"application/xhtml+xml\" properties=\"nav\"/><item id=\"res1\" href=\"styles/book.css\" media-type=\"text/css\"/><item id=\"res2\" href=\"text/b_222d024646a257e12cecc0dd.xhtml\" media-type=\"application/xhtml+xml\"/><item id=\"res3\" href=\"text/b_58bdc70269798bcabb28b6da.xhtml\" media-type=\"application/xhtml+xml\"/><item id=\"res4\" href=\"text/b_68b0cf76f5195f600c965bcc.xhtml\" media-type=\"application/xhtml+xml\"/></manifest><spine><itemref idref=\"res2\" properties=\"rendition:layout-pre-paginated rendition:page-spread-center\"/><itemref idref=\"res3\" properties=\"rendition:layout-pre-paginated page-spread-left\"/><itemref idref=\"res4\" properties=\"rendition:layout-reflowable\"/></spine></package>"
+    },
+    {
+      "fixture": "epub-phase11-roll.epub",
+      "layout": "roll",
+      "sha256": "1fa95a59f42db499c4ecd7641a5e0f218a3a6863cb41e996b6df312d0f86672a",
+      "bytes": 4426,
+      "validator": {
+        "tool": "epubcheck",
+        "version": "5.4.0",
+        "status": "passed",
+        "outputSha256": "1fa95a59f42db499c4ecd7641a5e0f218a3a6863cb41e996b6df312d0f86672a",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "opf": "<?xml version=\"1.0\" encoding=\"utf-8\"?><package xmlns=\"http://www.idpf.org/2007/opf\" unique-identifier=\"pub-id\" version=\"3.0\"><metadata xmlns:dc=\"http://purl.org/dc/elements/1.1/\"><dc:identifier id=\"pub-id\">urn:uuid:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa</dc:identifier><dc:title>Measured fixed/mixed fixture</dc:title><dc:language>en</dc:language><meta property=\"rendition:layout\">roll</meta><meta property=\"dcterms:modified\">2026-12-02T00:00:00Z</meta></metadata><manifest><item id=\"res0\" href=\"nav.xhtml\" media-type=\"application/xhtml+xml\" properties=\"nav\"/><item id=\"res1\" href=\"styles/book.css\" media-type=\"text/css\"/><item id=\"res2\" href=\"text/b_222d024646a257e12cecc0dd.xhtml\" media-type=\"application/xhtml+xml\"/><item id=\"res3\" href=\"text/b_58bdc70269798bcabb28b6da.xhtml\" media-type=\"application/xhtml+xml\"/><item id=\"res4\" href=\"text/b_68b0cf76f5195f600c965bcc.xhtml\" media-type=\"application/xhtml+xml\"/></manifest><spine><itemref idref=\"res2\"/><itemref idref=\"res3\"/><itemref idref=\"res4\"/></spine></package>"
+    },
+    {
+      "fixture": "epub-phase10-trade.epub",
+      "sha256": "d7652d90554c8141e21c44bca20c27ddd3bf9dc2dea780d87a434732bb13359c",
+      "bytes": 3963,
+      "validator": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "d7652d90554c8141e21c44bca20c27ddd3bf9dc2dea780d87a434732bb13359c",
+        "findings": [],
+        "releaseAuthorized": false
+      }
+    },
+    {
+      "fixture": "epub-phase10-academic.epub",
+      "sha256": "95b3b5202b5a0696d02e95a51d139a35d54342dcc37e57609dc7779be418c508",
+      "bytes": 3963,
+      "validator": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "95b3b5202b5a0696d02e95a51d139a35d54342dcc37e57609dc7779be418c508",
+        "findings": [],
+        "releaseAuthorized": false
+      }
+    },
+    {
+      "fixture": "epub-phase10-accessible.epub",
+      "sha256": "2738e3190c4e29d15bc2aabacd362c266786325898ed1be3ae231188ab2a912a",
+      "bytes": 3961,
+      "validator": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "2738e3190c4e29d15bc2aabacd362c266786325898ed1be3ae231188ab2a912a",
+        "findings": [],
+        "releaseAuthorized": false
+      }
+    },
+    {
+      "fixture": "epub-phase10-fiction.epub",
+      "sha256": "d0210dcbc8a3a7fa3d8a2770660fa13b9b84ede521a280fc72182188283388c1",
+      "bytes": 3964,
+      "validator": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "d0210dcbc8a3a7fa3d8a2770660fa13b9b84ede521a280fc72182188283388c1",
+        "findings": [],
+        "releaseAuthorized": false
+      }
+    },
+    {
+      "fixture": "epub-phase10-nonfiction.epub",
+      "sha256": "3ed0b75470ad3fde0728e393be148976ede0995c7ac7f7566fb4dd6b937a29db",
+      "bytes": 3721,
+      "validator": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "3ed0b75470ad3fde0728e393be148976ede0995c7ac7f7566fb4dd6b937a29db",
+        "findings": [],
+        "releaseAuthorized": false
+      }
+    },
+    {
+      "fixture": "epub-phase10-textbook.epub",
+      "sha256": "155eda46264eece7128f48461a1d3201067f3e798ba3efe7e9faedaa6112758b",
+      "bytes": 3721,
+      "validator": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "155eda46264eece7128f48461a1d3201067f3e798ba3efe7e9faedaa6112758b",
+        "findings": [],
+        "releaseAuthorized": false
+      }
+    },
+    {
+      "fixture": "epub-phase10-figure-rich.epub",
+      "sha256": "397a3169f8c67deb369f170db081ad35b2d6b74da1e9192078ff937fb107b2be",
+      "bytes": 34306,
+      "validator": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "397a3169f8c67deb369f170db081ad35b2d6b74da1e9192078ff937fb107b2be",
+        "findings": [],
+        "releaseAuthorized": false
+      }
+    }
+  ]
+}
