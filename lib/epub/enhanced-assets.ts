@@ -1,0 +1,17 @@
+import 'server-only'
+import {publicationAssetReader} from './semantic-assets'
+import {inspectMedia,normalizeTiming} from './input-media'
+import {InputBuilder,inputHash} from './input-common'
+import {decodeInputRaster,inspectSvg,imageMediaType} from './input-images'
+import {mediaCapability} from './enhanced-book'
+import type {SemanticBook} from './semantic-book'
+const clock=(s:number)=>{const ms=Math.round(s*1000),h=Math.floor(ms/3600000),m=Math.floor(ms/60000)%60,seconds=Math.floor(ms/1000)%60;return [h,m,seconds].map(v=>String(v).padStart(2,'0')).join(':')+'.'+String(ms%1000).padStart(3,'0')}
+export function sanitizedCaptions(bytes:Buffer){const b=new InputBuilder('captions.vtt',bytes,'vtt');normalizeTiming(bytes,b,'vtt');return Buffer.from('WEBVTT\n\n'+b.result.nodes.map((n,i)=>String(i+1)+'\n'+clock(Number(n.attributes.start))+' --> '+clock(Number(n.attributes.end))+'\n'+n.text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')+'\n').join('\n'))}
+export function enhancedAssetIds(book:SemanticBook){return new Set([...(book.enhanced?.media??[]).flatMap(m=>[m.assetId,m.posterAssetId,m.captionAssetId].filter((id):id is string=>!!id)),...(book.enhanced?.cues??[]).map(c=>c.assetId)])}
+export async function enhancedAssetBytes(projectId:string,manifest:any[],book:SemanticBook,signal?:AbortSignal){const ids=enhancedAssetIds(book);if(!ids.size)return {resources:new Map<string,{bytes:Buffer;mediaType:string}>(),proofs:[]};const read=publicationAssetReader(projectId,manifest,signal),resources=new Map<string,{bytes:Buffer;mediaType:string}>(),proofs:any[]=[];let total=0
+ for(const id of enhancedAssetIds(book)){const asset=book.assets.find(a=>a.id===id);if(!asset?.available||asset.rights!=='reviewed'||!asset.licence||!asset.credit)throw Error('ENHANCED_ASSET_RIGHTS_REQUIRED');const bytes=await read(asset),ext=asset.path.split('.').at(-1)!.toLowerCase();if(bytes.length>16*1024*1024)throw Error('ENHANCED_ASSET_LIMIT');let output=bytes,type=asset.mediaType
+  if(['mp3','mp4','m4a','wav'].includes(ext)){const observed=inspectMedia(bytes,ext),capability=mediaCapability(observed.mediaType,observed.codec);if(observed.mediaType!==asset.mediaType||Math.abs(Number(observed.durationSeconds)-Number(asset.properties.durationSeconds))>.02||observed.codec!==asset.properties.codec)throw Error('MEDIA_OBSERVATION_CHANGED');proofs.push({assetId:id,sha256:inputHash(bytes),...observed,...capability});if(!capability.playable)continue}
+  else if(ext==='vtt'){output=sanitizedCaptions(bytes);type='text/vtt'}else if(ext==='svg'){output=Buffer.from(inspectSvg(bytes).svg);type='image/svg+xml'}else if(['png','jpg','jpeg','webp'].includes(ext)){output=(await decodeInputRaster(bytes,imageMediaType(asset.path))).png;type='image/png'}else throw Error('ENHANCED_ASSET_FORMAT_GATED')
+  total+=output.length;if(total>64*1024*1024)throw Error('ENHANCED_TOTAL_LIMIT');resources.set(id,{bytes:output,mediaType:type})
+ }for(const binding of book.enhanced?.media??[]){if(!binding.captionAssetId)continue;const captions=resources.get(binding.captionAssetId);if(!captions)throw Error('CAPTIONS_UNAVAILABLE');const inspected=new InputBuilder('captions.vtt',captions.bytes,'vtt');normalizeTiming(captions.bytes,inspected,'vtt');const duration=Number(book.assets.find(a=>a.id===binding.assetId)?.properties.durationSeconds);if(!Number.isFinite(duration)||inspected.result.nodes.some(n=>Number(n.attributes.end)>duration+.02))throw Error('CAPTIONS_EXCEED_MEDIA_DURATION')}return {resources,proofs}
+}

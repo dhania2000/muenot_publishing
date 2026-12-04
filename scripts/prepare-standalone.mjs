@@ -12,6 +12,9 @@ if (!existsSync(join(standalone, 'server.js'))) {
 }
 
 const copies = [
+  [join(root, 'scripts', 'epub-math-svg-worker.mjs'), join(standalone, 'scripts', 'epub-math-svg-worker.mjs')],
+  [join(root, 'node_modules', '@mathjax', 'src'), join(standalone, 'node_modules', '@mathjax', 'src')],
+  [join(root, 'node_modules', '@mathjax', 'mathjax-newcm-font'), join(standalone, 'node_modules', '@mathjax', 'mathjax-newcm-font')],
   [join(root, '.next', 'static'), join(standalone, '.next', 'static')],
   [join(root, 'public'), join(standalone, 'public')],
 ]

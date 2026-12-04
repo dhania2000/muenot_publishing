@@ -1,19 +1,26 @@
+import {preparedSourceMath} from './math-fallback'
+import {applyEnhancedCommand} from './enhanced-book'
+import {applyScholarlyCommand} from './scholarly-book'
 import {applyLayoutCommand} from './layout-engine'
 import {previewSemanticSearch} from './semantic-search'
 import 'server-only'
 import {sanitizePresentationMathml,validateEquation} from '@/lib/alt-text/math-validation'
 import {semanticHash,semanticId,semanticNodes,semanticIssues,validateSemanticBook,BLOCK_KINDS,type SemanticBook,type SemanticBlock,type BlockKind} from './semantic-book'
-export type SemanticEdit={op:'publication'|'page'|'position'|'page_review'|'paginate'|'split_auto'|'text'|'kind'|'attributes'|'chapter'|'move'|'split'|'merge'|'insert'|'remove'|'navigation'|'metadata'|'style'|'replace'|'comment'|'resolve'|'approve';targetId:string;value:unknown;reason:string}
+export type SemanticEdit={op:'asset_rights'|'math_normalize'|'equation_ref'|'enhanced'|'media'|'media_review'|'narration'|'narration_review'|'quiz'|'pronunciation'|'motion'|'enhanced_remove'|'scholar'|'stem_assign'|'science'|'stem_review'|'citation'|'term'|'figure_description'|'publication'|'page'|'position'|'page_review'|'paginate'|'split_auto'|'text'|'kind'|'attributes'|'chapter'|'move'|'split'|'merge'|'insert'|'remove'|'navigation'|'metadata'|'style'|'replace'|'comment'|'resolve'|'approve';targetId:string;value:unknown;reason:string}
 const object=(v:any):v is Record<string,any>=>!!v&&typeof v==='object'&&!Array.isArray(v)
 const text=(s:any,max=16000)=>typeof s==='string'&&s.isWellFormed()&&s.length<=max&&!/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/.test(s)
-export function parseSemanticEdit(v:any):SemanticEdit|null{if(!object(v)||Object.keys(v).sort().join()!=='op,reason,targetId,value'||!['publication','page','position','page_review','paginate','split_auto','text','kind','attributes','chapter','move','split','merge','insert','remove','navigation','metadata','style','replace','comment','resolve','approve'].includes(v.op)||!text(v.targetId,100)||!text(v.reason,1000)||v.reason.trim().length<20||Buffer.byteLength(JSON.stringify(v.value)??'')>64000)return null;return structuredClone(v) as SemanticEdit}
+export function parseSemanticEdit(v:any):SemanticEdit|null{if(!object(v)||Object.keys(v).sort().join()!=='op,reason,targetId,value'||!['asset_rights','math_normalize','equation_ref','enhanced','media','media_review','narration','narration_review','quiz','pronunciation','motion','enhanced_remove','scholar','stem_assign','science','stem_review','citation','term','figure_description','publication','page','position','page_review','paginate','split_auto','text','kind','attributes','chapter','move','split','merge','insert','remove','navigation','metadata','style','replace','comment','resolve','approve'].includes(v.op)||!text(v.targetId,100)||!text(v.reason,1000)||v.reason.trim().length<20||Buffer.byteLength(JSON.stringify(v.value)??'')>64000)return null;return structuredClone(v) as SemanticEdit}
 const exact=(v:any,keys:string)=>object(v)&&Object.keys(v).sort().join()===keys
 export function safeExternalLink(value:string){if(value.length>2000||/[\x00-\x20\x7f\\]/.test(value))throw Error('SEMANTIC_URI_UNSAFE');const u=new URL(value);if(!['https:','http:','mailto:','tel:'].includes(u.protocol)||u.username||u.password)throw Error('SEMANTIC_URI_UNSAFE');return u.href}
 const attributeKeys=new Set('level header scope headers colspan rowspan caption description alt decorative credit licence assetId captionId cropAlternative fallbackAssetId noteType targetId externalUrl language direction pageLabel landmarkType listType start label notation fallback specialistVerified align listMarker detailSensitive bold italic underline superscript subscript'.split(' '))
 export function applySemanticEdit(prior:SemanticBook,raw:SemanticEdit,actorId:number,at:string):SemanticBook{
  const edit=parseSemanticEdit(raw);if(!edit)throw Error('SEMANTIC_COMMAND_INVALID');const book=structuredClone(prior),entries=semanticNodes(book),entry=entries.find(r=>r.node.id===edit.targetId),node=entry?.node,chapter=book.chapters.find(c=>c.id===edit.targetId),v=edit.value,newId=(salt:string)=>semanticId(book.baselineSha256,semanticHash([semanticHash(prior),edit,actorId,salt])),assert=(condition:unknown,code='SEMANTIC_EDIT_INVALID')=>{if(!condition)throw Error(code)}
  const annotate=(n:SemanticBlock)=>{n.lastEdit={actorId,at,reason:edit.reason}}
+ if(['asset_rights','enhanced','media','media_review','narration','narration_review','quiz','pronunciation','motion','enhanced_remove'].includes(edit.op))applyEnhancedCommand(book,edit,actorId,at)
+ if(['scholar','stem_assign','science','stem_review','citation','term','figure_description'].includes(edit.op))applyScholarlyCommand(book,edit,actorId,at)
  if(['publication','page','position','page_review','paginate','split_auto'].includes(edit.op))applyLayoutCommand(book,edit,actorId,at)
+ if(edit.op==='math_normalize'){assert(node?.kind==='math'&&v===null);node!.attributes.mathml=preparedSourceMath(node!);node!.attributes.specialistVerified=false;annotate(node!)}
+ if(edit.op==='equation_ref'){assert(node?.kind==='link'&&typeof v==='string'&&entries.some(r=>r.node.id===v&&r.node.kind==='math'));node!.attributes.originalCalloutText??=node!.text;node!.attributes.targetId=v as string;node!.attributes.equationCitation=true;annotate(node!)}
  if(edit.op==='text'){assert(node&&!node.children.length&&text(v)&&!['image','audio','video'].includes(node.kind));node!.text=v as string;annotate(node!)}
  if(edit.op==='kind'){assert(node&&typeof v==='string'&&BLOCK_KINDS.includes(v as BlockKind));node!.kind=v as BlockKind;annotate(node!)}
  if(edit.op==='attributes'){

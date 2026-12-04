@@ -15,7 +15,7 @@ export function checkGuidelineOutput(bytes:Buffer,plan:EpubDraft,rules:EpubGuide
  const finish=()=>({tool:GUIDELINE_CHECKER_VERSION,outputSha256,checks,securityFailures,releaseBlocked:securityFailures.length>0||checks.some(c=>c.strength==='MUST'&&c.applicable&&!['passed','not_applicable'].includes(c.result))})
  if(bytes.length>25*1024*1024){securityFailures.push('Output exceeds the bounded inspection limit.');for(const c of checks.filter(c=>c.applicable)){c.result='unable_to_test';c.verificationStatus='review-required'}return finish()}
  try{
-  const manifest=inspectPackage(bytes,'epub'),entries=readZipDirectory(bytes),byName=new Map(entries.map(e=>[e.name.toLowerCase(),e]))
+  const manifest=inspectPackage(bytes,'epub',true),entries=readZipDirectory(bytes),byName=new Map(entries.map(e=>[e.name.toLowerCase(),e]))
   const read=(path:string)=>{const e=byName.get(path.toLowerCase());if(!e)throw Error('Missing output part');return readZipEntryBytes(bytes,e,4*1024*1024)}
   const xml=new XMLParser({ignoreAttributes:false,removeNSPrefix:true,processEntities:true}),pkg=xml.parse(read(manifest.rootfile!).toString('utf8')).package,metadata=pkg?.metadata??{},root=manifest.rootfile!.split('/').slice(0,-1).join('/'),items=list(pkg?.manifest?.item),spine=list(pkg?.spine?.itemref)
   const docs:{path:string;body:string}[]=[],imageParts:{path:string;type:string}[]=[]

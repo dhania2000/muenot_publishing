@@ -16,7 +16,7 @@ export const EPUB_PROFILES = [
   {id:"roll",name:"Continuous / roll",sources:"Long illustrated content",detail:"Plan a continuous reading presentation.",limit:"A product layout choice, not a separate EPUB standard.",page:"layout-settings",status:"Conditional"},
   {id:"accessible",name:"Accessible publication",sources:"Structured sources with reviewed alternatives",detail:"Target accessible navigation, text and media alternatives.",limit:"Automated checks and human review are both required.",page:"accessibility-checks",status:"Planned"},
   {id:"enhanced",name:"Enhanced / multimedia",sources:"Text, licensed audio and video",detail:"Plan synchronized narration and rich media.",limit:"Codecs, rights, transcripts and reader support must be verified.",page:"media-manager",status:"Conditional"},
-  {id:"stem",name:"STEM",sources:"DOCX, XML, LaTeX",detail:"Preserve equations, notation, tables and scientific figures.",limit:"Recognition and accessible math require expert review.",page:"accessibility-checks",status:"Planned"},
+  {id:"stem",name:"STEM",sources:"DOCX, XML, LaTeX",detail:"Preserve equations, notation, tables and scientific figures.",limit:"Supported notation, figures and source comparisons require assigned experts and actual reader QA.",page:"accessibility-checks",status:"Conditional"},
   {id:"legacy",name:"Legacy EPUB",sources:"Rights-cleared EPUB 2 / earlier EPUB 3",detail:"Plan inspection, migration and explicit feature-loss review.",limit:"DRM removal and protected-source processing are unsupported.",page:"epub-validation",status:"Conditional"},
 ] as const
 export function selectionProblems(s:EpubSelection):string[]{

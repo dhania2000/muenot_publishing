@@ -34,7 +34,7 @@ export async function normalizeEpubInput(source:NormalizationSource,rawOptions:u
   else if(ext==='tex')normalizeLatex(source.bytes,b)
   else if(ext==='idml')normalizeIdml(source.bytes,b)
   else if(ext==='epub')normalizeExistingEpub(source.bytes,b,options!)
-  else if(['srt','vtt','smil'].includes(ext))normalizeTiming(source.bytes,b,ext as any)
+  else if(['srt','vtt','smil'].includes(ext)){normalizeTiming(source.bytes,b,ext as any);b.result.metadata.dependencyOnly=true;if(ext==='vtt')b.asset(source.name,source.bytes,'text/vtt',b.ref('caption-source'),{captions:true})}
   else if(['mp3','wav','mp4','m4a','aac','ogg','webm'].includes(ext))normalizeMedia(source.bytes,b,ext)
   else if(ext==='css'){checkCss(inputText(source.bytes),b,b.ref('source'),source.name);b.result.metadata.dependencyOnly=true}
   else if(ext==='zip')b.finding('PACKAGE_MAPPING_REQUIRED','Package manifest is safe to inspect; choose an explicit document entry point and asset/dependency map instead of guessing file order.',b.ref('package'),true)
