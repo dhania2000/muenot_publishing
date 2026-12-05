@@ -33,7 +33,7 @@ export function detectEpubSource(name:string):EpubSelection["source"]|null {
   if(["pptx","ppt"].includes(ext??""))return "presentation"
   if(["xlsx","xls","csv"].includes(ext??""))return "tables"
   if(["txt","md","markdown"].includes(ext??""))return "text"
-  if(ext==="css")return "styles"
+  if(["css","ttf","otf"].includes(ext??""))return "styles"
   if(["mp3","wav","mp4","m4a","aac","ogg","webm","srt","vtt","smil"].includes(ext??""))return "media"
   if(["qxp","qxd","indd"].includes(ext??""))return "dtp"
   if(["jats","bits","nlm","dbk","tei","dita","ditamap","xsd"].includes(ext??""))return "xml"

@@ -1,0 +1,3108 @@
+{
+  "date": "2026-12-05",
+  "globalTasks": [
+    196,
+    225
+  ],
+  "buildVersion": "2026.12.05.1",
+  "sourceDocxSha256": "bc52ba4dd650ba6febc96bdb2ff327c36802ac8b04ac6e95deac17a1af54f0d5",
+  "fixtureScope": "Owned synthetic source and mapping font only. No customer data, live security verdict, qualified human signoff or native EPUB reader/AT proof.",
+  "verificationLogs": [
+    {
+      "localLog": "epub-phases14-15-regression-delivery.log",
+      "sha256": "00fee27dc27cb49ccea0164f3e9260cf0851bafc557f754d5fc3ca896002fae5",
+      "assertedSummary": [
+        "1974 passed",
+        "54 skipped",
+        "209 passed"
+      ]
+    },
+    {
+      "localLog": "epub-phases14-15-real-accepted.log",
+      "sha256": "57e513013e8fee190fcc20d0144cda1af38aedd5f5fead0ae9e617c6b3de776d",
+      "assertedSummary": [
+        "63 passed",
+        "8 passed"
+      ]
+    },
+    {
+      "localLog": "epub-phases14-15-build-accepted.log",
+      "sha256": "a364866c9d0e6a9da72c4f778e6a0156ec3396067b33fde5ad10621f145de027",
+      "assertedSummary": [
+        "266/266",
+        "postbuild",
+        "epub-font-worker.py",
+        "epub-ace-chrome-worker.cjs"
+      ]
+    },
+    {
+      "localLog": "epub-phase14-retained-genres.log",
+      "sha256": "7c48744ee9808f43ab49bed376ba735ecdd5d7cc518a3a6a8c58a6c7a7712a6f",
+      "assertedSummary": [
+        "5 passed"
+      ]
+    }
+  ],
+  "regression": {
+    "passed": 1974,
+    "failed": 0,
+    "skipped": 54,
+    "passingFiles": 209,
+    "skippedFiles": 9,
+    "totalFiles": 218
+  },
+  "realToolSuite": {
+    "passed": 63,
+    "failed": 0,
+    "files": 8,
+    "actualEpubPackageCases": 45,
+    "actualAceCases": 2,
+    "optInActualFontCases": 3,
+    "ordinarySourceRightsCases": 13
+  },
+  "packages": [
+    {
+      "fixture": "epub-enhanced-audio.epub",
+      "bytes": 32233,
+      "sha256": "3d0a6b65c9a1d72bc0df5399e0f766243528891f1465e75e03eb30c3cfe83716",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "3d0a6b65c9a1d72bc0df5399e0f766243528891f1465e75e03eb30c3cfe83716",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_596e829aebf5bf47431ec560.mp3",
+          "bytes": 32600,
+          "sha256": "4d59d3c3678aad5955bcc17fc2b34e8b428ee4d5d37c60442fd3352c38fbfe78"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 406,
+          "sha256": "9bc61d2526177556f9d1e438a8d065f2d49570945b6dd6f1f84ef59d3be092de"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 876,
+          "sha256": "2e22dcdc57171963c12fced8481ec9ed5d64a6954b80ddb5e8bb417254a74a2c"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_b3c71900a5dcebd88513506c.xhtml",
+          "bytes": 1282,
+          "sha256": "d44517916303852595086a3fbd84e9e70ac0d548ded9c8b6c5c53c1c1fbc948a"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-enhanced-motion-static.epub",
+      "bytes": 3690,
+      "sha256": "25b0110d9baeafd1140d359b9b74da6729c615387b34cdba648006ee4990d568",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "25b0110d9baeafd1140d359b9b74da6729c615387b34cdba648006ee4990d568",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_4aa85e11080201e4e066738b.svg",
+          "bytes": 248,
+          "sha256": "f3fe45db8604b4960b9f7f71b8d8427d9c23d8094e696b65aa4c0215ac9e4d80"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 406,
+          "sha256": "9bc61d2526177556f9d1e438a8d065f2d49570945b6dd6f1f84ef59d3be092de"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 880,
+          "sha256": "a5e759c2a19f4bc20a45c93f35d98043793c95c09171a4d5d1dacc939a0505cc"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_b3c71900a5dcebd88513506c.xhtml",
+          "bytes": 1227,
+          "sha256": "1b7146c94cffa6db4820e8a6bcde52cfcf771a568cf28f867db3a2652be773ce"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-enhanced-motion.epub",
+      "bytes": 4339,
+      "sha256": "f707b01095967960c9effbf963cc2baed3b343c1ade179dd3edd0089824cee34",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "f707b01095967960c9effbf963cc2baed3b343c1ade179dd3edd0089824cee34",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_4aa85e11080201e4e066738b.svg",
+          "bytes": 248,
+          "sha256": "f3fe45db8604b4960b9f7f71b8d8427d9c23d8094e696b65aa4c0215ac9e4d80"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 406,
+          "sha256": "9bc61d2526177556f9d1e438a8d065f2d49570945b6dd6f1f84ef59d3be092de"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 975,
+          "sha256": "9990a6be91cc6e407afdfc40d960e36e7ccb475e031ce9d8444dbfaa9b47bcf5"
+        },
+        {
+          "path": "EPUB/scripts/enhanced.js",
+          "bytes": 1016,
+          "sha256": "c90b5448f54c27e0f83ca35b0928ec292a6b0a1548cb94af2e4f6048c74c2baa"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_b3c71900a5dcebd88513506c.xhtml",
+          "bytes": 1355,
+          "sha256": "de860a801af7096392c34178e0577da252f807c1f391c08b0e00dda079297b8e"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-enhanced-overlay.epub",
+      "bytes": 32966,
+      "sha256": "510676695158a9dfaf7548280a2334c70cd265b2fc40a55ec05b24c559699212",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "510676695158a9dfaf7548280a2334c70cd265b2fc40a55ec05b24c559699212",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_596e829aebf5bf47431ec560.mp3",
+          "bytes": 32600,
+          "sha256": "4d59d3c3678aad5955bcc17fc2b34e8b428ee4d5d37c60442fd3352c38fbfe78"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 406,
+          "sha256": "9bc61d2526177556f9d1e438a8d065f2d49570945b6dd6f1f84ef59d3be092de"
+        },
+        {
+          "path": "EPUB/overlays/b_b3c71900a5dcebd88513506c.smil",
+          "bytes": 459,
+          "sha256": "59fc02e20f78ddcc91ffb6dad2adbdde9fd8438df0d74212e1f435348442cace"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1232,
+          "sha256": "1ffa7eca3b141a2eca7a155be66f0955069965f7882851c088806d306621f84b"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_b3c71900a5dcebd88513506c.xhtml",
+          "bytes": 1859,
+          "sha256": "a407d71f475e9cf24a545fd0e5e032384690ad19333f5066bf311911e66d101e"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-enhanced-quiz-static.epub",
+      "bytes": 3342,
+      "sha256": "c248e742d9d92138b0a3b5af990ec391689654c767bc663a427390c394dca0ed",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "c248e742d9d92138b0a3b5af990ec391689654c767bc663a427390c394dca0ed",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 406,
+          "sha256": "9bc61d2526177556f9d1e438a8d065f2d49570945b6dd6f1f84ef59d3be092de"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 789,
+          "sha256": "77a6c1eb88f70540cdeb08972971116ed4d68ab47abfad5865569fdc0c823669"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_b3c71900a5dcebd88513506c.xhtml",
+          "bytes": 1351,
+          "sha256": "34a71bbaa59c9b2da97b31c774be62abb7e24542a776d8c0edaafdc9bc6b45b4"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-enhanced-quiz.epub",
+      "bytes": 4017,
+      "sha256": "7b20bb9c155e76b83c19577fe664b0aaa49200c8d0150c1a0c40870b6ba7868d",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "7b20bb9c155e76b83c19577fe664b0aaa49200c8d0150c1a0c40870b6ba7868d",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 406,
+          "sha256": "9bc61d2526177556f9d1e438a8d065f2d49570945b6dd6f1f84ef59d3be092de"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 884,
+          "sha256": "125853bf0ec9893da01d925bef1da6dfff5a177028d52b4899605113653bbac3"
+        },
+        {
+          "path": "EPUB/scripts/enhanced.js",
+          "bytes": 1016,
+          "sha256": "c90b5448f54c27e0f83ca35b0928ec292a6b0a1548cb94af2e4f6048c74c2baa"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_b3c71900a5dcebd88513506c.xhtml",
+          "bytes": 1532,
+          "sha256": "3f3a82b527d0676df66a7e48bd6d16409bf9c5508f55f9aa8fa611e0bab2cc05"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-enhanced-video.epub",
+      "bytes": 23011,
+      "sha256": "a79923e2cb6f520dbf6f0a4faab88a1dcab888f626d10a5f11fd71746101bef7",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "a79923e2cb6f520dbf6f0a4faab88a1dcab888f626d10a5f11fd71746101bef7",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_0c7129856e279c35bfef93b4.mp4",
+          "bytes": 21075,
+          "sha256": "1dfd8ecd657e2f39a128be7371d741842ebad18ef7561a0ca699aec548efb584"
+        },
+        {
+          "path": "EPUB/assets/b_118c61194e9fd768d02232ea.vtt",
+          "bytes": 71,
+          "sha256": "b9a3ace4a21c9f8df1cda957101fd46e5f707b00fa6b481f037e5a8607330a13"
+        },
+        {
+          "path": "EPUB/assets/b_b9f49c3526af8a38c3ebaf5d.png",
+          "bytes": 700,
+          "sha256": "e151b6d2065c66620c9a79aa15e5a7a4f53eb72078f215caea0a969a2bae3fc1"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 406,
+          "sha256": "9bc61d2526177556f9d1e438a8d065f2d49570945b6dd6f1f84ef59d3be092de"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1044,
+          "sha256": "d6a0d4c7a9c2ba967b41ffd458765924cbe9ed1e8d02b1d30fe06ce4aa39ddb5"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_b3c71900a5dcebd88513506c.xhtml",
+          "bytes": 1552,
+          "sha256": "cfbb6f3cb850457ed129415b354c88ca279da1a0a29b5ea331f0e0dd8c6d909f"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-enhanced-word.epub",
+      "bytes": 33181,
+      "sha256": "b0002e33b4a45270c4f8eea3e6f474829c538167f853700dc90766c0c8f719bd",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "b0002e33b4a45270c4f8eea3e6f474829c538167f853700dc90766c0c8f719bd",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_596e829aebf5bf47431ec560.mp3",
+          "bytes": 32600,
+          "sha256": "4d59d3c3678aad5955bcc17fc2b34e8b428ee4d5d37c60442fd3352c38fbfe78"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 406,
+          "sha256": "9bc61d2526177556f9d1e438a8d065f2d49570945b6dd6f1f84ef59d3be092de"
+        },
+        {
+          "path": "EPUB/overlays/b_b3c71900a5dcebd88513506c.smil",
+          "bytes": 1355,
+          "sha256": "558067e82a88652b52e4a3c1cb00407ca85a340953d907b642570b0593a43472"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1229,
+          "sha256": "5cb35fdc9ee3bb1983836d83d838c825806cf4c9ee51ee17b43ef77455b62629"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_b3c71900a5dcebd88513506c.xhtml",
+          "bytes": 2059,
+          "sha256": "4c94d532b6d16402b46ebfd80388bfc0c7558abe419b937d83e5b99c9bd6b89c"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-generated-complex-2.0.1.epub",
+      "bytes": 4247,
+      "sha256": "7af1f83669d11b7c0a538f263a48ddcb4384c1bf6139900a953dffa4ad8ea150",
+      "epubcheck": {
+        "status": "passed",
+        "version": "5.3.0",
+        "evidence": "Existing package-conformance case asserts real proof status and exact byte hash; raw JSON not separately persisted by that earlier case. See accepted suite log hash."
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_1bc98e123cb500e30d008acd.png",
+          "bytes": 68,
+          "sha256": "e7b30a02c71f0398b4badfd11965e357f6cb1bcaea739eb291eb29b8fc87ef88"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 927,
+          "sha256": "98372c2b93b80d5c2a132c65e1b3c994439419dd2f32010cd45d4b2fb965b005"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_8409443496829ce5763b9192.xhtml",
+          "bytes": 1594,
+          "sha256": "a4facd766ff76a262655c4958ee3a4bfcc44f64ee07c8363b8da55ac4f456055"
+        },
+        {
+          "path": "EPUB/text/b_df43f63ba760f48355bc3667.xhtml",
+          "bytes": 487,
+          "sha256": "f157f3b11a66f0052e351ffcb1ef8f811b13fb910c84528bbfdac2d5060cc941"
+        },
+        {
+          "path": "EPUB/toc.ncx",
+          "bytes": 585,
+          "sha256": "11883c81cc3781d68efb497c39990e6cbfe923135ead95d1c5ab3cd24d613fcd"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-generated-complex-3.3.epub",
+      "bytes": 4962,
+      "sha256": "7871892ebaccc969dc1ffb1ac1093180abe0136155092592a74aa80f40026580",
+      "epubcheck": {
+        "status": "passed",
+        "version": "5.3.0",
+        "evidence": "Existing package-conformance case asserts real proof status and exact byte hash; raw JSON not separately persisted by that earlier case. See accepted suite log hash."
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_1bc98e123cb500e30d008acd.png",
+          "bytes": 68,
+          "sha256": "e7b30a02c71f0398b4badfd11965e357f6cb1bcaea739eb291eb29b8fc87ef88"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 806,
+          "sha256": "279f606a93c1f99c52073c287669cf3f53c01054550e32d56838344439e8a577"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1111,
+          "sha256": "7547c1c278a78e87729461ff4e3572591e704fca375dd65d3f86621339f998c2"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_8409443496829ce5763b9192.xhtml",
+          "bytes": 2420,
+          "sha256": "351f1f7430dd1835379338999ba6c79330fdff953fef93382e5b7c16acba51ca"
+        },
+        {
+          "path": "EPUB/text/b_df43f63ba760f48355bc3667.xhtml",
+          "bytes": 819,
+          "sha256": "c2e01317c9690e156bbb4594c27bb036f056de1c659ce40451d6ba30db5923da"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-generated-validation-2.0.1.epub",
+      "bytes": 3130,
+      "sha256": "34ed66521fe4737f943256953fd8dff0e5ce2ebd5e57a484be04d8ef62f5dfce",
+      "epubcheck": {
+        "status": "passed",
+        "version": "5.3.0",
+        "evidence": "Existing package-conformance case asserts real proof status and exact byte hash; raw JSON not separately persisted by that earlier case. See accepted suite log hash."
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 696,
+          "sha256": "cd124db79e0315518ccd93ab19c72cfff57c903278d90690836d84367d3673c8"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_38b5a82d7f442f40c013402d.xhtml",
+          "bytes": 700,
+          "sha256": "6d7577df89fc77f2fe49b50a17228747658f25f69abb32179306aea657b5993a"
+        },
+        {
+          "path": "EPUB/toc.ncx",
+          "bytes": 738,
+          "sha256": "0c7ce8015a8f2e019ce5d933d3f1ec87db6a88425c0a25d0b08b1b6524ea4c25"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-generated-validation-3.3.epub",
+      "bytes": 3293,
+      "sha256": "aca3e4b5c7d4ed5b3b9ed794dee2bc54a5a098b703ae6a470b7f01d54cee74f5",
+      "epubcheck": {
+        "status": "passed",
+        "version": "5.3.0",
+        "evidence": "Existing package-conformance case asserts real proof status and exact byte hash; raw JSON not separately persisted by that earlier case. See accepted suite log hash."
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 509,
+          "sha256": "bceb4648f468e29d7dfff439bd2c47d087fe0393fd9a5089a6fdb1c0f96e5ac9"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 827,
+          "sha256": "cae04c02fe9b98b1727ff0d1ec7ba4b4b2eff8f0389b4eb3d7c2d59c70561534"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_38b5a82d7f442f40c013402d.xhtml",
+          "bytes": 1032,
+          "sha256": "0d9d9cf716d588cfaec53dd155e77d7b1b1e5a7c93583fac421ae6793f03b725"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase10-academic.epub",
+      "bytes": 4772,
+      "sha256": "707506cef7013929da4951daebbb5e4148363b178809c476e037734b75b3158f",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "707506cef7013929da4951daebbb5e4148363b178809c476e037734b75b3158f",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 951,
+          "sha256": "2d2ec255f19b2094e6692bc60d68bfb11ae102ebdf4f1d6926893c0f0fc760c3"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1036,
+          "sha256": "20434659027f54b75ecbf97f3fdaba8336668fedd73667e60330993d3a18aa81"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2700,
+          "sha256": "5cbbb0ff02438ab736894c89251341b21099a8db1dccefa7689b32c7e646efde"
+        },
+        {
+          "path": "EPUB/text/b_222d024646a257e12cecc0dd.xhtml",
+          "bytes": 824,
+          "sha256": "73bc3d403c63e61cf078e3d4f4d769eeb8937aa0000569d160cf698e70fc75d3"
+        },
+        {
+          "path": "EPUB/text/b_58bdc70269798bcabb28b6da.xhtml",
+          "bytes": 824,
+          "sha256": "346ee1e177cae291c12c7cf31b3a2421ed0251aee7a2522efaf1cac116739eae"
+        },
+        {
+          "path": "EPUB/text/b_68b0cf76f5195f600c965bcc.xhtml",
+          "bytes": 824,
+          "sha256": "6c94e2be5d745879ce423852643869202607fe54c79055a8e330a881baea42bc"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase10-accessible.epub",
+      "bytes": 4770,
+      "sha256": "f89de4a2f22561fa6bfcf259129ba2d830ff2489e27b37974337db17e52d3c50",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "f89de4a2f22561fa6bfcf259129ba2d830ff2489e27b37974337db17e52d3c50",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 951,
+          "sha256": "2d2ec255f19b2094e6692bc60d68bfb11ae102ebdf4f1d6926893c0f0fc760c3"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1036,
+          "sha256": "20434659027f54b75ecbf97f3fdaba8336668fedd73667e60330993d3a18aa81"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "cbf05d8ab311e7e170e246986f11422bf18a00624d1f93e5e09d0028f15fdea9"
+        },
+        {
+          "path": "EPUB/text/b_222d024646a257e12cecc0dd.xhtml",
+          "bytes": 824,
+          "sha256": "73bc3d403c63e61cf078e3d4f4d769eeb8937aa0000569d160cf698e70fc75d3"
+        },
+        {
+          "path": "EPUB/text/b_58bdc70269798bcabb28b6da.xhtml",
+          "bytes": 824,
+          "sha256": "346ee1e177cae291c12c7cf31b3a2421ed0251aee7a2522efaf1cac116739eae"
+        },
+        {
+          "path": "EPUB/text/b_68b0cf76f5195f600c965bcc.xhtml",
+          "bytes": 824,
+          "sha256": "6c94e2be5d745879ce423852643869202607fe54c79055a8e330a881baea42bc"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase10-genre-accessible.epub",
+      "bytes": 4774,
+      "sha256": "cf9357139d4b00482a6f3db97ae4c43984721c63a500221536b7c7ccd0f429f8",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "cf9357139d4b00482a6f3db97ae4c43984721c63a500221536b7c7ccd0f429f8",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 951,
+          "sha256": "2d2ec255f19b2094e6692bc60d68bfb11ae102ebdf4f1d6926893c0f0fc760c3"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1046,
+          "sha256": "7968ff88dd44423ec0d8cd6276589f032c4dbf9e5409f267f2300902fdb6a317"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "cbf05d8ab311e7e170e246986f11422bf18a00624d1f93e5e09d0028f15fdea9"
+        },
+        {
+          "path": "EPUB/text/b_222d024646a257e12cecc0dd.xhtml",
+          "bytes": 824,
+          "sha256": "73bc3d403c63e61cf078e3d4f4d769eeb8937aa0000569d160cf698e70fc75d3"
+        },
+        {
+          "path": "EPUB/text/b_58bdc70269798bcabb28b6da.xhtml",
+          "bytes": 824,
+          "sha256": "346ee1e177cae291c12c7cf31b3a2421ed0251aee7a2522efaf1cac116739eae"
+        },
+        {
+          "path": "EPUB/text/b_68b0cf76f5195f600c965bcc.xhtml",
+          "bytes": 824,
+          "sha256": "6c94e2be5d745879ce423852643869202607fe54c79055a8e330a881baea42bc"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase10-genre-fiction.epub",
+      "bytes": 4772,
+      "sha256": "5f17e28e6745965e35f8d171a2df905cd6649b1cf07845b612497cb1c9590444",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "5f17e28e6745965e35f8d171a2df905cd6649b1cf07845b612497cb1c9590444",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 951,
+          "sha256": "2d2ec255f19b2094e6692bc60d68bfb11ae102ebdf4f1d6926893c0f0fc760c3"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1043,
+          "sha256": "dac987c55e5efca1439105b0e78d9b217d072877839a9036a063f14a9b9fcfeb"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_222d024646a257e12cecc0dd.xhtml",
+          "bytes": 824,
+          "sha256": "73bc3d403c63e61cf078e3d4f4d769eeb8937aa0000569d160cf698e70fc75d3"
+        },
+        {
+          "path": "EPUB/text/b_58bdc70269798bcabb28b6da.xhtml",
+          "bytes": 824,
+          "sha256": "346ee1e177cae291c12c7cf31b3a2421ed0251aee7a2522efaf1cac116739eae"
+        },
+        {
+          "path": "EPUB/text/b_68b0cf76f5195f600c965bcc.xhtml",
+          "bytes": 824,
+          "sha256": "6c94e2be5d745879ce423852643869202607fe54c79055a8e330a881baea42bc"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase10-genre-figure-rich.epub",
+      "bytes": 35000,
+      "sha256": "4f50c478c0511ddb3630f1d66a38ad064582e0a389de14e57e5882f0ccec6ded",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "4f50c478c0511ddb3630f1d66a38ad064582e0a389de14e57e5882f0ccec6ded",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_1bc98e123cb500e30d008acd.png",
+          "bytes": 37242,
+          "sha256": "56b56419be0ac9d0a02d01aef2b75d2e10968bfa0f70700e42b42deb3b2ccca4"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 806,
+          "sha256": "cb77e7f3f3b59d406bdd0c38478eb3a82ca4c2e58df4f0cf5cc3c17126b16d65"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 984,
+          "sha256": "efca30345595ff6306769eae9142e503434f4f9821d8d875eb9bc3d2602355e9"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_df43f63ba760f48355bc3667.xhtml",
+          "bytes": 3472,
+          "sha256": "464414cca3e3ae94885973bd6b88e6bd00fc920ef41085ca46785c28bfd0c995"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase10-genre-nonfiction.epub",
+      "bytes": 4340,
+      "sha256": "8ddfa359445656c12268215d34542631abe9bf0febdd3dccccfe150bf4a690b2",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "8ddfa359445656c12268215d34542631abe9bf0febdd3dccccfe150bf4a690b2",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_1bc98e123cb500e30d008acd.png",
+          "bytes": 68,
+          "sha256": "e7b30a02c71f0398b4badfd11965e357f6cb1bcaea739eb291eb29b8fc87ef88"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 806,
+          "sha256": "cb77e7f3f3b59d406bdd0c38478eb3a82ca4c2e58df4f0cf5cc3c17126b16d65"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 983,
+          "sha256": "d078fbc5624fea66b17800a91b58905dc4846cb660f8cacc48a5c0542c52212b"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_df43f63ba760f48355bc3667.xhtml",
+          "bytes": 2618,
+          "sha256": "449e02cb8148773f072959685f9af9749c5d17ffd7a2b9b82f8928e935229f6f"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase10-genre-textbook.epub",
+      "bytes": 4339,
+      "sha256": "13a5fe524dc3691d3c03d6c8995be0a8ab31eaacf92de949ced0202d387873cb",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "13a5fe524dc3691d3c03d6c8995be0a8ab31eaacf92de949ced0202d387873cb",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_1bc98e123cb500e30d008acd.png",
+          "bytes": 68,
+          "sha256": "e7b30a02c71f0398b4badfd11965e357f6cb1bcaea739eb291eb29b8fc87ef88"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 806,
+          "sha256": "cb77e7f3f3b59d406bdd0c38478eb3a82ca4c2e58df4f0cf5cc3c17126b16d65"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 981,
+          "sha256": "4b362b94f6cdab1de0a5685b6dfe86f185eb5f1f21740012656444354755e5db"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2700,
+          "sha256": "5cbbb0ff02438ab736894c89251341b21099a8db1dccefa7689b32c7e646efde"
+        },
+        {
+          "path": "EPUB/text/b_df43f63ba760f48355bc3667.xhtml",
+          "bytes": 2618,
+          "sha256": "449e02cb8148773f072959685f9af9749c5d17ffd7a2b9b82f8928e935229f6f"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase10-trade.epub",
+      "bytes": 4771,
+      "sha256": "4e7ca501fb9433f241073b9faf0497dc4843149b1ccd5c53fd2f49540f2b7d54",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "4e7ca501fb9433f241073b9faf0497dc4843149b1ccd5c53fd2f49540f2b7d54",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 951,
+          "sha256": "2d2ec255f19b2094e6692bc60d68bfb11ae102ebdf4f1d6926893c0f0fc760c3"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1036,
+          "sha256": "20434659027f54b75ecbf97f3fdaba8336668fedd73667e60330993d3a18aa81"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_222d024646a257e12cecc0dd.xhtml",
+          "bytes": 824,
+          "sha256": "73bc3d403c63e61cf078e3d4f4d769eeb8937aa0000569d160cf698e70fc75d3"
+        },
+        {
+          "path": "EPUB/text/b_58bdc70269798bcabb28b6da.xhtml",
+          "bytes": 824,
+          "sha256": "346ee1e177cae291c12c7cf31b3a2421ed0251aee7a2522efaf1cac116739eae"
+        },
+        {
+          "path": "EPUB/text/b_68b0cf76f5195f600c965bcc.xhtml",
+          "bytes": 824,
+          "sha256": "6c94e2be5d745879ce423852643869202607fe54c79055a8e330a881baea42bc"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase11-fixed.epub",
+      "bytes": 5247,
+      "sha256": "ddcf89b0989c2a7c1dfe9df6a1361ebf31b529c90889a8594df9114e1a320458",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "ddcf89b0989c2a7c1dfe9df6a1361ebf31b529c90889a8594df9114e1a320458",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 951,
+          "sha256": "2d2ec255f19b2094e6692bc60d68bfb11ae102ebdf4f1d6926893c0f0fc760c3"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1187,
+          "sha256": "e10a198a4fa81832dc416734b12afa4cf3f6996b853e9134dac69c189969cb13"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_222d024646a257e12cecc0dd.xhtml",
+          "bytes": 1179,
+          "sha256": "84706ed53ca02b764370301a09357ffa8486cc7f749b7406225ad6d7d8c5c250"
+        },
+        {
+          "path": "EPUB/text/b_58bdc70269798bcabb28b6da.xhtml",
+          "bytes": 1179,
+          "sha256": "5e000133af13b4be05a20c2b5623bac4472636f64c49c89e88c8dfbc245910b8"
+        },
+        {
+          "path": "EPUB/text/b_68b0cf76f5195f600c965bcc.xhtml",
+          "bytes": 1179,
+          "sha256": "7eb7bc15e168d41115500aef5568cc3e0b8d1e048b890225b2cde86e75892a54"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase11-mixed.epub",
+      "bytes": 5113,
+      "sha256": "843f2a23dcd80174585abca31f1615e83d6a638402dd2bc602ba3f0c265e60d3",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "843f2a23dcd80174585abca31f1615e83d6a638402dd2bc602ba3f0c265e60d3",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 951,
+          "sha256": "2d2ec255f19b2094e6692bc60d68bfb11ae102ebdf4f1d6926893c0f0fc760c3"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1256,
+          "sha256": "e586cbe82637d068d35dee442c25a415b4e0d01e32aea48f698790c8fc706949"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_222d024646a257e12cecc0dd.xhtml",
+          "bytes": 1179,
+          "sha256": "84706ed53ca02b764370301a09357ffa8486cc7f749b7406225ad6d7d8c5c250"
+        },
+        {
+          "path": "EPUB/text/b_58bdc70269798bcabb28b6da.xhtml",
+          "bytes": 1179,
+          "sha256": "5e000133af13b4be05a20c2b5623bac4472636f64c49c89e88c8dfbc245910b8"
+        },
+        {
+          "path": "EPUB/text/b_68b0cf76f5195f600c965bcc.xhtml",
+          "bytes": 824,
+          "sha256": "6c94e2be5d745879ce423852643869202607fe54c79055a8e330a881baea42bc"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase11-roll.epub",
+      "bytes": 5201,
+      "sha256": "c5d2de59636659a7af498c7c8bc894b326c806ef71f62c015fc128fddefc6dbe",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.4.0",
+        "status": "passed",
+        "outputSha256": "c5d2de59636659a7af498c7c8bc894b326c806ef71f62c015fc128fddefc6dbe",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 951,
+          "sha256": "2d2ec255f19b2094e6692bc60d68bfb11ae102ebdf4f1d6926893c0f0fc760c3"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1030,
+          "sha256": "6aa566e2a10b4ce9e5c6c25571f6126ec69c0c3f7cb511eb901c1b25168ca46e"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_222d024646a257e12cecc0dd.xhtml",
+          "bytes": 1179,
+          "sha256": "84706ed53ca02b764370301a09357ffa8486cc7f749b7406225ad6d7d8c5c250"
+        },
+        {
+          "path": "EPUB/text/b_58bdc70269798bcabb28b6da.xhtml",
+          "bytes": 1179,
+          "sha256": "5e000133af13b4be05a20c2b5623bac4472636f64c49c89e88c8dfbc245910b8"
+        },
+        {
+          "path": "EPUB/text/b_68b0cf76f5195f600c965bcc.xhtml",
+          "bytes": 1179,
+          "sha256": "7eb7bc15e168d41115500aef5568cc3e0b8d1e048b890225b2cde86e75892a54"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-ar.epub",
+      "bytes": 3590,
+      "sha256": "2277c6ba68c66db7dbe3ca92ec07eb1c841d3fdb487abafcb3c5338334b177b5",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "2277c6ba68c66db7dbe3ca92ec07eb1c841d3fdb487abafcb3c5338334b177b5",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "53e4bf2eb11b4c473b1591db50ad0214a0a3d1a85076370ec9d1485d9af0987e"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1468,
+          "sha256": "820d638b41be1e11844ffd1fb77cdffac1d02a4a7e272f63fd30ea65f460ffff"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 792,
+          "sha256": "df8930a90402499a72b4acfc7b6b1cea5e39ea90878de98aec07b78900024176"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-bn.epub",
+      "bytes": 3546,
+      "sha256": "c50f4403a0e27a9cd197e17b7032b43af6175321b7a8ed1cb08da4b75c94822d",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "c50f4403a0e27a9cd197e17b7032b43af6175321b7a8ed1cb08da4b75c94822d",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "1ff4657737d1f6c9e2f3d0a5262f3d3887607d7f2461cb8b95922ae3eadbb30c"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "6dc5a2f0da83f583ad32ad3d00b478100ba4ee1babdc5dc95b67993f9a3d3e74"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 781,
+          "sha256": "ee4a7de1b99536bd244cacd8a6020bf6161b4c8494204bc5221a261a9c69189d"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-en.epub",
+      "bytes": 3520,
+      "sha256": "54d6fbf6192afad20e5067576e060c8948a5484d553ab520e7172c9bd94fcb66",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "54d6fbf6192afad20e5067576e060c8948a5484d553ab520e7172c9bd94fcb66",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "585a43b17622e8d11469babf277b27d340b825dff017596c2991e0923ddc1c7c"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "5bfee946d7f3b09e10991c22b16d7dd327e78f32333ebd180e7380d5841b783a"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 770,
+          "sha256": "e3464cb135df61eab806477bdea6736d79e7e99366e682e2a0fdf75cc87c4f7c"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-fa.epub",
+      "bytes": 3581,
+      "sha256": "3ff2b7ad846eaef678de37296b3a08962df4e631d16ed2591d600cdb83875a56",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "3ff2b7ad846eaef678de37296b3a08962df4e631d16ed2591d600cdb83875a56",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "08be0aa283af89e5446516dedee5e90a9234773bdacee4a9940d0f1577bd1571"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1468,
+          "sha256": "adc8f5fc23933c1b7fa929f9d722fbbe5b0ab7e8460e8c5e0bf85d47fb7dfa67"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 787,
+          "sha256": "923a4a6a2219627ce15a31479c8902e9288ed9f26d58caf85ab49f07e7e8de82"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-font.epub",
+      "bytes": 4831,
+      "sha256": "89269dfff2bb5888304aeb8e2911b1756d0dc0cf008a70fb757f13fcd1cc56a8",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "89269dfff2bb5888304aeb8e2911b1756d0dc0cf008a70fb757f13fcd1cc56a8",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/font-licences.xhtml",
+          "bytes": 509,
+          "sha256": "6734cff2df33dec756f89cc4fec3de1e681578cb1805369db631253cd3d5ec73"
+        },
+        {
+          "path": "EPUB/fonts/b_5d615cde52678dfedad6c885.ttf",
+          "bytes": 2248,
+          "sha256": "1443f9f11821ecb61f308bcc95e8f548cfdce9bc3c237e11a3296839b9e54800"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 558,
+          "sha256": "d6a4c5f534a59d630447f73cbc74cd861b64c0211b24b17fccbab5c1c26e9299"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 981,
+          "sha256": "87610a86b26c4af4c4b2839fe560069d196acd1f03da71e292b19be263936654"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3361,
+          "sha256": "0af26fd9e381b232c7fb7ba382bc260473e31521b1d8abca6664b9b1d846f5a3"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 777,
+          "sha256": "c6a7e8a72dfcb2793bf75a54f2a378097e3cc4eac89403684c805eebe9816fb6"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-gu.epub",
+      "bytes": 3568,
+      "sha256": "29acae95540173c6ed8b2a3a91b3c551c26a51e91f93bfd2d2193df8135c911e",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "29acae95540173c6ed8b2a3a91b3c551c26a51e91f93bfd2d2193df8135c911e",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "044569dcbd1f696f2d865c8bc6257270bb444ada936a2eadfac066b87604f66f"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "609d361fcf8448c2b46a3995f133f3774198dddb1e81e479dcbcb0b5dc8aa224"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 797,
+          "sha256": "b0302b6ab8123c20b32b41c34da7cc7635af1a0289d415b5b3697935ab6e3d21"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-he.epub",
+      "bytes": 3570,
+      "sha256": "21175f6dc83e3d111a1c468e7d97fd386d9d7ce90d77a088b4fe860b03589dd9",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "21175f6dc83e3d111a1c468e7d97fd386d9d7ce90d77a088b4fe860b03589dd9",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "088e30a8e28c1dc99e4268f4f4d56b41fdc06e6dfebf6e3f1533cef1cb801979"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1468,
+          "sha256": "4f742c72e6a2f1b68a8b18f916a49aadf24ec2f6e2fad810a7bfea3c79ba3cc4"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 780,
+          "sha256": "7bd177021cd1fe745534695db17273666ec8052aaeb033dc0b09addcb6143170"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-hi.epub",
+      "bytes": 3574,
+      "sha256": "5d518dcce91e567b9531a4af006357f433a55d3964cbafb9023dcea7d41e5bee",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "5d518dcce91e567b9531a4af006357f433a55d3964cbafb9023dcea7d41e5bee",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "40994214379164692bc2d1347f2f50f6ce770d5b093b5a6c0f2b948b45fe8152"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "1b9f61c28aad9ed2274d99ec7ded64b6fe4ac49a3e4cadd9908e36223df11f6b"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 807,
+          "sha256": "1c580307867a5a10a083894149e0e6855ce518cc11d56ef82d01a53ca9de8c14"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-ja.epub",
+      "bytes": 3573,
+      "sha256": "12fd75c296415ce417ca94e5c8e027846cc6cdba275c9a66b3118e88d8588404",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "12fd75c296415ce417ca94e5c8e027846cc6cdba275c9a66b3118e88d8588404",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "80720c19bea63a7a9459fa8aaadf65117ef94ee2cedd67230efafe805213a90d"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "bee66704026caa21cbc7104297fb7eadbd82574fff35481e551dcd668d0351e0"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 783,
+          "sha256": "cdf57c68713ceb3a88458bb1e0e6d62062c594e386d3c0d4a22c1762821cea6d"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-kn.epub",
+      "bytes": 3563,
+      "sha256": "8a6651a3590c55a9cdd3cb000e48e698d4667403f58d4ef7a6487de01a35111a",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "8a6651a3590c55a9cdd3cb000e48e698d4667403f58d4ef7a6487de01a35111a",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "03a5679b2506c5df95dc70af2b8e4e322b9d191dccba365ee792a76cd4dc417a"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "1172d20952e439798c4038f40842110966236471cd8377fe4450c4540de08768"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 791,
+          "sha256": "14d6d187e35ebf02aac90c540b25101d0c3b0cef0eee0c76e8c5d82d5330df13"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-ko.epub",
+      "bytes": 3545,
+      "sha256": "e5b207dfec69a6be196403c14871f788df69316fab54d21f6e3997d61cf733c0",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "e5b207dfec69a6be196403c14871f788df69316fab54d21f6e3997d61cf733c0",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "815f77cb4522db035e3007b720d4f36bccdcc43c5ba044ee2df847264936948e"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "2b5ba867e510305db04784fccf28ab049e9be2a11e7735bb21ab74170f048e04"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 766,
+          "sha256": "d23e17edb7dd57c5a88dc3acf84f94e49daa487b62b3a4915a4a8ead9ae541a8"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-ml.epub",
+      "bytes": 3563,
+      "sha256": "91048a1aa9ef16756f86cecbcc777c8633c7202bbd08f6a57147ceddefa905d9",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "91048a1aa9ef16756f86cecbcc777c8633c7202bbd08f6a57147ceddefa905d9",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "9aac2190ba8c39a1afcd3db790b78d86827fcaf9234edf86e424d54b113e5b97"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "f079bd9660559ab0132451863ae500a50cf0c12f7e4b5ba1a9b22d3fdd5263df"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 794,
+          "sha256": "cf582d398f9aa457cf8a3101f8e1ed82fb83d1729800b6ab019a1368fcf55d62"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-mr.epub",
+      "bytes": 3564,
+      "sha256": "306c52553fbb54d034bed6770e9a663d6c3b3e927b101f5f0b3a16c48c137958",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "306c52553fbb54d034bed6770e9a663d6c3b3e927b101f5f0b3a16c48c137958",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "cc8d61ead97ac7d56c3a4af0a15e8369f2f58886644252d32a3120e910d188b7"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "ad295e45402c1e962adfe115cb40bc4e48a18fc7a8599c438ffcb43a7e6f5765"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 815,
+          "sha256": "fd416416ca09a91379dd45bea6088f44f512c1c4714674e446fc93885f2eb266"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-pa.epub",
+      "bytes": 3563,
+      "sha256": "3851f9436cd3bfc858b18a8630d91262d17f41ad98780751a29a90e2e2e7533a",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "3851f9436cd3bfc858b18a8630d91262d17f41ad98780751a29a90e2e2e7533a",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "8bfab8714ae151c15eabdf6c3e8b50b4e41e73c0bb9e41b306582faf53bcf745"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "93c83fde3d67812ce39471a84951d094df175bead74bcec15d6ff87a1c0f49fc"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 796,
+          "sha256": "30eb3a989feffa3d360f47bcb52f39970a6a5a21099c7dfb6ad3654cac561552"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-sa.epub",
+      "bytes": 3567,
+      "sha256": "86b8271b4cd3924b9d210896a495682a38450051425ec70ce20392c34366241b",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "86b8271b4cd3924b9d210896a495682a38450051425ec70ce20392c34366241b",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "853fad1fa58ba4553eefca0fd63e3cb679940348bff43962a3a3d5a1cc818933"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "9f79c2a46e8131d52e0772844293c13cfeaf41bc9b4e1b279b8688e1acc1cfe1"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 811,
+          "sha256": "f9128ff5faba3da6ff372077a6f07e55fdd373039d05bfdbffd47477c9d5381b"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-ta.epub",
+      "bytes": 3549,
+      "sha256": "e47d906ab3c888821c95ea17dc37dce930a5c42d55346afa3b45437a84456822",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "e47d906ab3c888821c95ea17dc37dce930a5c42d55346afa3b45437a84456822",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "72ead4f9d223d9699bf924a3963aa23a5c586b91c3b241a3c55c73d4e60f0f72"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "9eb15440b9854ffa19f0d1139cc6bba026c6c9c6fd2994c2ffbbb0bf9dfc9989"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 785,
+          "sha256": "797fbe084ebf9c02a1da786474bcdbf5d0f8446eea7a5a5a8c761130e6dc7fd6"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-te.epub",
+      "bytes": 3563,
+      "sha256": "1776d2e73b8a2bc7e1bf0abfaa92e93a37f2ed5d66f6eedee0891bab868a5e28",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "1776d2e73b8a2bc7e1bf0abfaa92e93a37f2ed5d66f6eedee0891bab868a5e28",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "133f091eb1b9ea0caa4c5cac3a00bcc894cea953adfc027b87472d4f8d3f70a8"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1435,
+          "sha256": "24ff10f6b2b10b79f3362dc3f268e954e5d7884217daa8476077269396aa3641"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 794,
+          "sha256": "710346adb6b06560e7bd650a566376a5b350f9f0a90422886a2daaaa23edeb54"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-ur.epub",
+      "bytes": 3582,
+      "sha256": "c6c71ad112e583fbe5b64a0a426db00deb1aac7bf380bfbd0afad2e7efadeb9a",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "c6c71ad112e583fbe5b64a0a426db00deb1aac7bf380bfbd0afad2e7efadeb9a",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "152a404bec2fdb2aa5e0881ae6d77dd3aa1b2e547ea17efe94ad011706b2c765"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1468,
+          "sha256": "77fc8edd0da4761c8b3acf2b0d0465d29e59f5632bacd3565979874ba3abfe87"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 783,
+          "sha256": "b9cda5ed711449099ee2e12292f3ef8b3b9cadb429bdb2e1ac83f2674a8235f3"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-vertical.epub",
+      "bytes": 3353,
+      "sha256": "ef5f4c8f71055c3fa5ff29bf49c6f205d76cf9284e6b4ff41b0ad7c646fde5d6",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "ef5f4c8f71055c3fa5ff29bf49c6f205d76cf9284e6b4ff41b0ad7c646fde5d6",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 400,
+          "sha256": "f72ebbdd0049cd94e2a460bacdedb575b7eb3528b3bdb3e53844fe4530006c6e"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 817,
+          "sha256": "942e876f714f567ad42395aa0c493c2b77f7222bcf8bd9ef7618684fa39d4458"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3231,
+          "sha256": "252294249cb5d7347269e5ae599f22af2045978a881de6668a0bc83f9aefda36"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 881,
+          "sha256": "f2c91525c3973e2d05d92eb090d3d5267b868bcb0fc883411f91041d065baffb"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-zh-Hans.epub",
+      "bytes": 3572,
+      "sha256": "f6b2082897a988e8d45fe5b76cee2ccb102881f662a9119a1a8e83fb201502ed",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "f6b2082897a988e8d45fe5b76cee2ccb102881f662a9119a1a8e83fb201502ed",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 410,
+          "sha256": "2e1c35034c3b399b8e56a5d9818fb8b69b87d16d46650ca5dc2becbe2beb2708"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1445,
+          "sha256": "4a8a93358d4172973729ee658e8c22dc6ab7cdd6eac1e4a17e9b67fed4a7227f"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 790,
+          "sha256": "243811b0b5c1912b5ed03e763fb4ff996b65131fe8018bfce47a28debbf18766"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-phase15-zh-Hant.epub",
+      "bytes": 3571,
+      "sha256": "63268e70c7c51ed482d0aababd7ed544ddf4ce55a058cdc8852ea540ff8d9785",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "63268e70c7c51ed482d0aababd7ed544ddf4ce55a058cdc8852ea540ff8d9785",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 410,
+          "sha256": "c4e622eddcb12542cdfffebb18651f5e7bf9ff72aa35c81de75c5c419227673b"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1445,
+          "sha256": "671cd25d7ccfaa00d7de946beb3780401aed118b5348d3ad392d1dfd10fe8dc8"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 3233,
+          "sha256": "db3ec8645c7e469dd17db038c427848aded39b014d44db2a5b8cc91ca63a307c"
+        },
+        {
+          "path": "EPUB/text/b_cad407da03f3f367dd3867af.xhtml",
+          "bytes": 790,
+          "sha256": "00270a65d04d4754d6ba8f574589a5f8e01255de4a624f53ba0c1479faaec5e2"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    },
+    {
+      "fixture": "epub-scholarly.epub",
+      "bytes": 10904,
+      "sha256": "d6539860af989daac45876db0862c00787a861fa2c1a74f2d945feadd5ead92e",
+      "epubcheck": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "d6539860af989daac45876db0862c00787a861fa2c1a74f2d945feadd5ead92e",
+        "findings": [],
+        "releaseAuthorized": false
+      },
+      "parts": [
+        {
+          "path": "mimetype",
+          "bytes": 20,
+          "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+        },
+        {
+          "path": "EPUB/assets/b_1bc98e123cb500e30d008acd.png",
+          "bytes": 68,
+          "sha256": "e7b30a02c71f0398b4badfd11965e357f6cb1bcaea739eb291eb29b8fc87ef88"
+        },
+        {
+          "path": "EPUB/math-credits.xhtml",
+          "bytes": 11832,
+          "sha256": "5b56a12ea84c109e1d33642f1d50b4a78e0e10017e6fbac7b37f652d090eb835"
+        },
+        {
+          "path": "EPUB/math/b_eb86fa9b10461bfbf0b68ae5.svg",
+          "bytes": 2335,
+          "sha256": "694e355a9e6d8d8c43ed1b3477371be0de6e816a11af3b3f44c85d3a2b1105e7"
+        },
+        {
+          "path": "EPUB/nav.xhtml",
+          "bytes": 1032,
+          "sha256": "fa66262fed690028ec6e32957dbd5bf040460dbff6190030aaa8ea2f84b6e8de"
+        },
+        {
+          "path": "EPUB/package.opf",
+          "bytes": 1289,
+          "sha256": "21ceed38cfceadab3ce275c864acefc14e116fec7cc8382fa7243c4480da5770"
+        },
+        {
+          "path": "EPUB/scholarly.xhtml",
+          "bytes": 1073,
+          "sha256": "fcf07c844ac14f33a1e548fee41f78ed3b729fac5c2d32b110197fb6a4da34fa"
+        },
+        {
+          "path": "EPUB/styles/book.css",
+          "bytes": 2699,
+          "sha256": "51e276bb9e4120dbdfd5cf01871eab7678e5e674df6194bd3e33a61f342fe710"
+        },
+        {
+          "path": "EPUB/text/b_df43f63ba760f48355bc3667.xhtml",
+          "bytes": 3336,
+          "sha256": "72944a70270d4fc421a7bb709198d75e20ca08dc97aca5c9795cfb6d68e4d531"
+        },
+        {
+          "path": "META-INF/container.xml",
+          "bytes": 237,
+          "sha256": "bfb30bbaa6c0cf4bd56947824391140ad64ec8e081e4c38a489f15102a81f35e"
+        }
+      ],
+      "nativeReaderVerified": false,
+      "releaseAuthorized": false
+    }
+  ],
+  "ace": {
+    "positive": {
+      "tool": "ace",
+      "version": "1.4.6",
+      "outputSha256": "639e703f9696a5ea7e8d9be8a2c86228c7ca6f838e5f8be7bf78078431de1109",
+      "status": "passed",
+      "findings": [],
+      "manualAssessment": "unverified",
+      "releaseAuthorized": false,
+      "rawReport": {
+        "@type": "earl:report",
+        "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+        "dct:title": "Ace Report",
+        "dct:description": "Report on automated accessibility checks for EPUB",
+        "dct:date": "12/5/2026, 2:32:13 PM",
+        "earl:assertedBy": {
+          "@type": "earl:software",
+          "doap:name": "DAISY Ace",
+          "doap:description": "DAISY Accessibility Checker for EPUB",
+          "doap:homepage": "http://daisy.github.io/ace",
+          "doap:created": "2017-07-01",
+          "doap:release": {
+            "doap:revision": "1.4.6"
+          }
+        },
+        "outlines": {
+          "toc": "<ol xmlns=\"http://www.w3.org/1999/xhtml\"><li>Source</li></ol>",
+          "headings": "<ul><li><span class=\"toc-h1\">Source</span><li><span class=\"toc-h1\">Contents</span></li></ul>",
+          "html": "<ol><li></li></ol>"
+        },
+        "data": {},
+        "properties": {
+          "hasManifestFallbacks": false,
+          "hasBindings": false,
+          "hasSVGContentDocuments": false,
+          "hasFormElements": false,
+          "hasMathML": false,
+          "hasPageBreaks": false
+        },
+        "earl:testSubject": {
+          "url": "..\\book.epub",
+          "metadata": {
+            "dc:identifier": "urn:uuid:dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+            "dc:title": "Language fixture",
+            "dc:language": "en",
+            "schema:accessMode": "textual",
+            "schema:accessibilityFeature": [
+              "tableOfContents",
+              "structuralNavigation"
+            ],
+            "schema:accessModeSufficient": "textual",
+            "schema:accessibilityHazard": "unknown",
+            "schema:accessibilitySummary": "EPUB Accessibility 1.1 assessment target. WCAG 2.2 AA assessment requires current automated and human evidence. No conformance certification is asserted. Reader/assistive-technology and hazard assessments remain separate. Readable source text and navigation are included; human assessment remains separate.",
+            "rendition:layout": "reflowable",
+            "dcterms:modified": "2026-12-05T00:00:00Z"
+          },
+          "links": {},
+          "epubVersion": "3.0"
+        },
+        "a11y-metadata": {
+          "missing": [
+            "a11y:certifiedBy",
+            "a11y:certifierCredential",
+            "a11y:certifierReport",
+            "dcterms:conformsTo"
+          ],
+          "empty": [],
+          "present": [
+            "schema:accessMode",
+            "schema:accessibilityFeature",
+            "schema:accessibilityHazard",
+            "schema:accessibilitySummary",
+            "schema:accessModeSufficient"
+          ]
+        },
+        "assertions": [
+          {
+            "@type": "earl:assertion",
+            "earl:result": {
+              "earl:outcome": "pass"
+            },
+            "assertions": [],
+            "earl:testSubject": {
+              "url": "/EPUB\\nav.xhtml"
+            }
+          },
+          {
+            "@type": "earl:assertion",
+            "earl:result": {
+              "earl:outcome": "pass"
+            },
+            "assertions": [],
+            "earl:testSubject": {
+              "url": "EPUB\\package.opf",
+              "dct:title": "Language fixture"
+            }
+          },
+          {
+            "@type": "earl:assertion",
+            "earl:result": {
+              "earl:outcome": "pass"
+            },
+            "assertions": [],
+            "earl:testSubject": {
+              "url": "text/b_cad407da03f3f367dd3867af.xhtml",
+              "dct:title": "language.txt"
+            }
+          },
+          {
+            "@type": "earl:assertion",
+            "earl:result": {
+              "earl:outcome": "pass"
+            },
+            "assertions": [],
+            "earl:testSubject": {
+              "url": "nav.xhtml",
+              "dct:title": "Contents"
+            }
+          }
+        ],
+        "earl:result": {
+          "earl:outcome": "pass"
+        }
+      },
+      "reportSha256": "66c441c3290fd50ae4481a9bf9310f990eb1943a5db0ee44fd59fdd63b4934e9"
+    },
+    "negative": {
+      "tool": "ace",
+      "version": "1.4.6",
+      "outputSha256": "74038014b8a236eb2be7e5d653f2a2308e4696aa8eac55fcfba4c773ece45dba",
+      "status": "failed",
+      "findings": [
+        {
+          "id": "ace-0",
+          "severity": "error",
+          "message": "TOC must match the publication reading order (text/b_cad407da03f3f367dd3867af.xhtml#b_3e88a8b3a5f7fa805efd061c [id!?])",
+          "location": "/EPUB\\nav.xhtml",
+          "resolved": false
+        },
+        {
+          "id": "ace-1",
+          "severity": "error",
+          "message": "Publications must declare the 'schema:accessibilityFeature' metadata",
+          "location": "EPUB\\package.opf",
+          "resolved": false
+        },
+        {
+          "id": "ace-2",
+          "severity": "error",
+          "message": "Publications must declare the 'schema:accessibilityHazard' metadata",
+          "location": "EPUB\\package.opf",
+          "resolved": false
+        },
+        {
+          "id": "ace-3",
+          "severity": "error",
+          "message": "Publications should declare the 'schema:accessibilitySummary' metadata",
+          "location": "EPUB\\package.opf",
+          "resolved": false
+        },
+        {
+          "id": "ace-4",
+          "severity": "error",
+          "message": "Publications must declare the 'schema:accessMode' metadata",
+          "location": "EPUB\\package.opf",
+          "resolved": false
+        },
+        {
+          "id": "ace-5",
+          "severity": "error",
+          "message": "Publications should declare the 'schema:accessModeSufficient' metadata",
+          "location": "EPUB\\package.opf",
+          "resolved": false
+        },
+        {
+          "id": "ace-6",
+          "severity": "error",
+          "message": "Document does not have a non-empty <title> element",
+          "location": "text/b_cad407da03f3f367dd3867af.xhtml",
+          "resolved": false
+        },
+        {
+          "id": "ace-7",
+          "severity": "error",
+          "message": "The <html> element does not have a lang attribute",
+          "location": "text/b_cad407da03f3f367dd3867af.xhtml",
+          "resolved": false
+        },
+        {
+          "id": "ace-8",
+          "severity": "error",
+          "message": "Element does not have an alt attribute\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute\nElement's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "location": "text/b_cad407da03f3f367dd3867af.xhtml",
+          "resolved": false
+        },
+        {
+          "id": "ace-9",
+          "severity": "error",
+          "message": "Element is in tab order and does not have accessible text\nElement does not have text that is visible to screen readers\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+          "location": "text/b_cad407da03f3f367dd3867af.xhtml",
+          "resolved": false
+        }
+      ],
+      "manualAssessment": "unverified",
+      "releaseAuthorized": false,
+      "rawReport": {
+        "@type": "earl:report",
+        "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+        "dct:title": "Ace Report",
+        "dct:description": "Report on automated accessibility checks for EPUB",
+        "dct:date": "12/5/2026, 2:32:15 PM",
+        "earl:assertedBy": {
+          "@type": "earl:software",
+          "doap:name": "DAISY Ace",
+          "doap:description": "DAISY Accessibility Checker for EPUB",
+          "doap:homepage": "http://daisy.github.io/ace",
+          "doap:created": "2017-07-01",
+          "doap:release": {
+            "doap:revision": "1.4.6"
+          }
+        },
+        "outlines": {
+          "toc": "<ol xmlns=\"http://www.w3.org/1999/xhtml\"><li>Source</li></ol>",
+          "headings": "<ul><ul><li><span class=\"toc-missing\">Missing heading: h2</span><ul><li><span class=\"toc-h3\">Invalid sequence</span></li></ul></li></ul></li><li><span class=\"toc-h1\">Contents</span></li></ul>",
+          "html": "<ol><li></li></ol>"
+        },
+        "data": {
+          "images": [
+            {
+              "src": "EPUB/text/missing.png",
+              "alt": null,
+              "role": null,
+              "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"missing.png\" />",
+              "location": "text/b_cad407da03f3f367dd3867af.xhtml#epubcfi(/4/4)"
+            }
+          ]
+        },
+        "properties": {
+          "hasManifestFallbacks": false,
+          "hasBindings": false,
+          "hasSVGContentDocuments": false,
+          "hasFormElements": false,
+          "hasMathML": false,
+          "hasPageBreaks": false
+        },
+        "earl:testSubject": {
+          "url": "..\\book.epub",
+          "metadata": {
+            "dc:identifier": "urn:uuid:dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+            "dc:title": "Language fixture",
+            "dc:language": "en",
+            "rendition:layout": "reflowable",
+            "dcterms:modified": "2026-12-05T00:00:00Z"
+          },
+          "links": {},
+          "epubVersion": "3.0"
+        },
+        "a11y-metadata": {
+          "missing": [
+            "schema:accessMode",
+            "schema:accessibilityFeature",
+            "schema:accessibilityHazard",
+            "schema:accessibilitySummary",
+            "schema:accessModeSufficient",
+            "a11y:certifiedBy",
+            "a11y:certifierCredential",
+            "a11y:certifierReport",
+            "dcterms:conformsTo"
+          ],
+          "empty": [],
+          "present": []
+        },
+        "assertions": [
+          {
+            "@type": "earl:assertion",
+            "earl:result": {
+              "earl:outcome": "fail"
+            },
+            "assertions": [
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "fail",
+                  "dct:description": "TOC must match the publication reading order (text/b_cad407da03f3f367dd3867af.xhtml#b_3e88a8b3a5f7fa805efd061c [id!?])"
+                },
+                "earl:assertedBy": "Ace",
+                "earl:mode": "automatic",
+                "earl:test": {
+                  "earl:impact": "serious",
+                  "dct:title": "epub-toc-order",
+                  "dct:description": "Ensures the publication TOC is ordered (text/b_cad407da03f3f367dd3867af.xhtml#b_3e88a8b3a5f7fa805efd061c [id!?])",
+                  "help": {
+                    "url": "http://kb.daisy.org/publishing/docs/navigation/toc.html",
+                    "dct:title": "Table of Contents",
+                    "dct:description": "Order the Table Of Contents items (text/b_cad407da03f3f367dd3867af.xhtml#b_3e88a8b3a5f7fa805efd061c [id!?])"
+                  },
+                  "rulesetTags": [
+                    "EPUB"
+                  ]
+                }
+              }
+            ],
+            "earl:testSubject": {
+              "url": "/EPUB\\nav.xhtml"
+            }
+          },
+          {
+            "@type": "earl:assertion",
+            "earl:result": {
+              "earl:outcome": "fail"
+            },
+            "assertions": [
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "fail",
+                  "dct:description": "Publications must declare the 'schema:accessibilityFeature' metadata"
+                },
+                "earl:assertedBy": "Ace",
+                "earl:mode": "automatic",
+                "earl:test": {
+                  "earl:impact": "serious",
+                  "dct:title": "metadata-accessibilityfeature",
+                  "dct:description": "Ensures a 'schema:accessibilityFeature' metadata is present",
+                  "help": {
+                    "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+                    "dct:title": "Schema.org Accessibility Metadata",
+                    "dct:description": "Add a 'schema:accessibilityFeature' metadata property to the Package Document"
+                  },
+                  "rulesetTags": [
+                    "EPUB"
+                  ]
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "fail",
+                  "dct:description": "Publications must declare the 'schema:accessibilityHazard' metadata"
+                },
+                "earl:assertedBy": "Ace",
+                "earl:mode": "automatic",
+                "earl:test": {
+                  "earl:impact": "serious",
+                  "dct:title": "metadata-accessibilityhazard",
+                  "dct:description": "Ensures a 'schema:accessibilityHazard' metadata is present",
+                  "help": {
+                    "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+                    "dct:title": "Schema.org Accessibility Metadata",
+                    "dct:description": "Add a 'schema:accessibilityHazard' metadata property to the Package Document"
+                  },
+                  "rulesetTags": [
+                    "EPUB"
+                  ]
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "fail",
+                  "dct:description": "Publications should declare the 'schema:accessibilitySummary' metadata"
+                },
+                "earl:assertedBy": "Ace",
+                "earl:mode": "automatic",
+                "earl:test": {
+                  "earl:impact": "moderate",
+                  "dct:title": "metadata-accessibilitysummary",
+                  "dct:description": "Ensures a 'schema:accessibilitySummary' metadata is present",
+                  "help": {
+                    "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+                    "dct:title": "Schema.org Accessibility Metadata",
+                    "dct:description": "Add a 'schema:accessibilitySummary' metadata property to the Package Document"
+                  },
+                  "rulesetTags": [
+                    "EPUB"
+                  ]
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "fail",
+                  "dct:description": "Publications must declare the 'schema:accessMode' metadata"
+                },
+                "earl:assertedBy": "Ace",
+                "earl:mode": "automatic",
+                "earl:test": {
+                  "earl:impact": "serious",
+                  "dct:title": "metadata-accessmode",
+                  "dct:description": "Ensures a 'schema:accessMode' metadata is present",
+                  "help": {
+                    "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+                    "dct:title": "Schema.org Accessibility Metadata",
+                    "dct:description": "Add a 'schema:accessMode' metadata property to the Package Document"
+                  },
+                  "rulesetTags": [
+                    "EPUB"
+                  ]
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "fail",
+                  "dct:description": "Publications should declare the 'schema:accessModeSufficient' metadata"
+                },
+                "earl:assertedBy": "Ace",
+                "earl:mode": "automatic",
+                "earl:test": {
+                  "earl:impact": "moderate",
+                  "dct:title": "metadata-accessmodesufficient",
+                  "dct:description": "Ensures a 'schema:accessModeSufficient' metadata is present",
+                  "help": {
+                    "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+                    "dct:title": "Schema.org Accessibility Metadata",
+                    "dct:description": "Add a 'schema:accessModeSufficient' metadata property to the Package Document"
+                  },
+                  "rulesetTags": [
+                    "EPUB"
+                  ]
+                }
+              }
+            ],
+            "earl:testSubject": {
+              "url": "EPUB\\package.opf",
+              "dct:title": "Language fixture"
+            }
+          },
+          {
+            "@type": "earl:assertion",
+            "earl:result": {
+              "earl:outcome": "fail"
+            },
+            "assertions": [
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "fail",
+                  "dct:description": "Document does not have a non-empty <title> element",
+                  "earl:pointer": {
+                    "cfi": [
+                      "/"
+                    ],
+                    "css": [
+                      "html"
+                    ]
+                  },
+                  "html": "<html xmlns=\"http://www.w3.org/1999/xhtml\"><head><title></title></head><body><h3>Invalid sequence</h3><img src=\"missing.png\" /><a href=\"#none\"></a></body></html>"
+                },
+                "earl:assertedBy": "aXe",
+                "earl:mode": "automatic",
+                "earl:test": {
+                  "earl:impact": "serious",
+                  "dct:title": "document-title",
+                  "dct:description": "Ensure each HTML document contains a non-empty <title> element",
+                  "help": {
+                    "url": "http://kb.daisy.org/publishing/docs/html/title.html",
+                    "dct:title": "Page Title",
+                    "dct:description": "Documents must have <title> element to aid in navigation"
+                  },
+                  "rulesetTags": [
+                    "cat.text-alternatives",
+                    "wcag2a",
+                    "wcag242",
+                    "TTv5",
+                    "TT12.a",
+                    "EN-301-549",
+                    "EN-9.2.4.2",
+                    "ACT",
+                    "RGAAv4",
+                    "RGAA-8.5.1"
+                  ]
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "fail",
+                  "dct:description": "The <html> element does not have a lang attribute",
+                  "earl:pointer": {
+                    "cfi": [
+                      "/"
+                    ],
+                    "css": [
+                      "html"
+                    ]
+                  },
+                  "html": "<html xmlns=\"http://www.w3.org/1999/xhtml\"><head><title></title></head><body><h3>Invalid sequence</h3><img src=\"missing.png\" /><a href=\"#none\"></a></body></html>"
+                },
+                "earl:assertedBy": "aXe",
+                "earl:mode": "automatic",
+                "earl:test": {
+                  "earl:impact": "serious",
+                  "dct:title": "html-has-lang",
+                  "dct:description": "Ensure every HTML document has a lang attribute",
+                  "help": {
+                    "url": "http://kb.daisy.org/publishing/docs/html/lang.html",
+                    "dct:title": "Language",
+                    "dct:description": "<html> element must have a lang attribute"
+                  },
+                  "rulesetTags": [
+                    "cat.language",
+                    "wcag2a",
+                    "wcag311",
+                    "TTv5",
+                    "TT11.a",
+                    "EN-301-549",
+                    "EN-9.3.1.1",
+                    "ACT",
+                    "RGAAv4",
+                    "RGAA-8.3.1"
+                  ]
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "fail",
+                  "dct:description": "Element does not have an alt attribute\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute\nElement's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+                  "earl:pointer": {
+                    "cfi": [
+                      "/4/4"
+                    ],
+                    "css": [
+                      "img"
+                    ]
+                  },
+                  "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"missing.png\" />"
+                },
+                "earl:assertedBy": "aXe",
+                "earl:mode": "automatic",
+                "earl:test": {
+                  "earl:impact": "critical",
+                  "dct:title": "image-alt",
+                  "dct:description": "Ensure <img> elements have alternative text or a role of none or presentation",
+                  "help": {
+                    "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+                    "dct:title": "Images",
+                    "dct:description": "Images must have alternative text"
+                  },
+                  "rulesetTags": [
+                    "cat.text-alternatives",
+                    "wcag2a",
+                    "wcag111",
+                    "section508",
+                    "section508.22.a",
+                    "TTv5",
+                    "TT7.a",
+                    "TT7.b",
+                    "EN-301-549",
+                    "EN-9.1.1.1",
+                    "ACT",
+                    "RGAAv4",
+                    "RGAA-1.1.1"
+                  ]
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "fail",
+                  "dct:description": "Element is in tab order and does not have accessible text\nElement does not have text that is visible to screen readers\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+                  "earl:pointer": {
+                    "cfi": [
+                      "/4/6"
+                    ],
+                    "css": [
+                      "a"
+                    ]
+                  },
+                  "html": "<a xmlns=\"http://www.w3.org/1999/xhtml\" href=\"#none\"></a>"
+                },
+                "earl:assertedBy": "aXe",
+                "earl:mode": "automatic",
+                "earl:test": {
+                  "earl:impact": "serious",
+                  "dct:title": "link-name",
+                  "dct:description": "Ensure links have discernible text",
+                  "help": {
+                    "url": "http://kb.daisy.org/publishing/docs/html/links.html",
+                    "dct:title": "Links",
+                    "dct:description": "Links must have discernible text"
+                  },
+                  "rulesetTags": [
+                    "cat.name-role-value",
+                    "wcag2a",
+                    "wcag244",
+                    "wcag412",
+                    "section508",
+                    "section508.22.a",
+                    "TTv5",
+                    "TT6.a",
+                    "EN-301-549",
+                    "EN-9.2.4.4",
+                    "EN-9.4.1.2",
+                    "ACT",
+                    "RGAAv4",
+                    "RGAA-6.2.1"
+                  ]
+                }
+              }
+            ],
+            "earl:testSubject": {
+              "url": "text/b_cad407da03f3f367dd3867af.xhtml"
+            }
+          },
+          {
+            "@type": "earl:assertion",
+            "earl:result": {
+              "earl:outcome": "pass"
+            },
+            "assertions": [],
+            "earl:testSubject": {
+              "url": "nav.xhtml",
+              "dct:title": "Contents"
+            }
+          }
+        ],
+        "earl:result": {
+          "earl:outcome": "fail"
+        }
+      },
+      "reportSha256": "790d80dd7fdd50d67971c63e03a726b84ffac25644220002deb8d445d2ac8c12"
+    }
+  },
+  "font": {
+    "proof": {
+      "family": "Muenot Mapping Fixture",
+      "style": "Regular",
+      "mediaType": "font/ttf",
+      "weight": 400,
+      "italic": false,
+      "fsType": 0,
+      "subset": true,
+      "sourceBytes": 4764,
+      "outputBytes": 1540,
+      "sourceGlyphs": 97,
+      "outputGlyphs": 9,
+      "missingCodePoints": [],
+      "missingCount": 0,
+      "coveredCodePoints": [
+        32,
+        67,
+        97,
+        98,
+        99,
+        101,
+        102,
+        233
+      ],
+      "sourceTables": [
+        "GlyphOrder",
+        "OS/2",
+        "cmap",
+        "glyf",
+        "head",
+        "hhea",
+        "hmtx",
+        "loca",
+        "maxp",
+        "name",
+        "post"
+      ],
+      "outputTables": [
+        "GlyphOrder",
+        "OS/2",
+        "cmap",
+        "glyf",
+        "head",
+        "hhea",
+        "hmtx",
+        "loca",
+        "maxp",
+        "name",
+        "post"
+      ],
+      "tool": "fontTools",
+      "version": "4.69.1",
+      "shapingVerified": false,
+      "sourceSha256": "cad8e4cbec03f8edefeaa08b8d580f886ad205bc97fee0650d4cb3a93d1e5558",
+      "outputSha256": "090960fd885fb9be341457c6e55f8c1b74ca264e4a8f380da44315a1542cfc1b"
+    },
+    "fixtureLimitation": "Synthetic boxes for cmap/subset/rights only; not a reading font or shaping proof."
+  },
+  "standalone": {
+    "status": "passed",
+    "standaloneFont": {
+      "version": "4.69.1",
+      "sourceBytes": 4764,
+      "outputBytes": 1540,
+      "missingCount": 0,
+      "shapingVerified": false
+    },
+    "standaloneAce": {
+      "version": "1.4.6",
+      "reportSha256": "1f6cabd984c0651ab81199146c8dc909b7109ffd7a9414c1d196fc776c8b407d",
+      "outcome": "pass"
+    },
+    "nativeReader": "unverified",
+    "releaseAuthorized": false
+  },
+  "browser": {
+    "scope": "Actual components and generated preview with synthetic local API; no live write.",
+    "reflow": {
+      "textPercent": 400,
+      "bodyClientWidth": 240,
+      "bodyScrollWidth": 240,
+      "fontSize": "64px",
+      "sourceRetained": true
+    },
+    "rtl": {
+      "bodyDirection": "rtl",
+      "isolation": "bdi dir=rtl",
+      "logicalTextRetained": true
+    },
+    "indic": {
+      "hindiTextRetained": true,
+      "qualifiedProof": false
+    },
+    "vertical": {
+      "writingMode": "vertical-rl",
+      "rubyBase": "漢字",
+      "rubyReading": "かんじ"
+    },
+    "concurrentReview": {
+      "deliberateResponse": 409,
+      "draftRetained": true,
+      "outputSwitchWhileDirty": "disabled",
+      "discardRestoresControls": true
+    }
+  },
+  "releaseAuthorized": false,
+  "nativeReaderVerified": false,
+  "assistiveTechnologyVerified": false,
+  "productionDeployed": false
+}

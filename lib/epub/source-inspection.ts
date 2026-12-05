@@ -21,6 +21,7 @@ export function inspectEpubSource(name:string,bytes:Buffer,declaredMime=""):Sour
   if(ext==="pptx"){const checked=validateDocumentBytes(bytes,"pptx");if(!checked.ok)reject(checked.code,checked.message)}
   mime=ext==="odt"?"application/vnd.oasis.opendocument.text":ext==="pptx"?"application/vnd.openxmlformats-officedocument.presentationml.presentation":"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";classification="structured_office_requires_normalization";reviewRequired=true
  }else if(kind==="dtp")reject("LICENSED_DTP_ADAPTER_UNAVAILABLE","No native QuarkXPress/InDesign adapter is configured. Export an authorized IDML, EPUB, structured HTML/XML or PDF plus linked assets and font rights.")
+ else if(kind==='styles'&&['ttf','otf'].includes(ext!)){if(bytes.length>8*1024*1024||bytes.length<12||!(bytes.subarray(0,4).equals(Buffer.from([0,1,0,0]))||bytes.subarray(0,4).toString()==='OTTO'))reject('FONT_SIGNATURE','Supply a bounded static TTF or OTF font with embedding rights.');mime=ext==='otf'?'font/otf':'font/ttf';classification='font_requires_embedding_grant_and_glyph_inspection';reviewRequired=true}
  else if(kind==="media"&&!["srt","vtt","smil"].includes(ext!)){
   try{mime=inspectMedia(bytes,ext!).mediaType}catch{return reject("MEDIA_CODEC_UNSUPPORTED","Supply complete supported PCM WAV, MPEG-1 Layer III or MP4/M4A media with transcript/timing assets.")};classification="media_rights_timing_review";reviewRequired=true
  }else if(kind==="images"&&ext==="svg"){

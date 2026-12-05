@@ -1,4 +1,5 @@
 import 'server-only'
+import {collectSourceNavigation} from './imported-navigation'
 import {InputBuilder,InputPackage,failInput,descendants,xmlAttr,xmlChildren,xmlContent,localResource,inputText} from './input-common'
 import {markupNodes,checkCss} from './input-markup'
 import {inspectPackage} from './package-inspection'
@@ -15,6 +16,7 @@ export function normalizeExistingEpub(bytes:Buffer,b:InputBuilder,options:InputO
  if(!seen.size)failInput('EPUB_SPINE_MISSING','The source has no usable spine; repair the package.')
  const nav=[...items.values()].find(item=>item.properties.split(/\s+/).includes('nav'));b.result.metadata.navigationPart=nav?.path??null
  for(const ncx of [...items.values()].filter(item=>item.type==='application/x-dtbncx+xml'&&item.path)){const ncxRoot=pack.xml(ncx.path!)!;b.result.metadata.legacyNcx=ncx.path;for(const content of descendants(ncxRoot,'content')){const target=localResource(ncx.path!,xmlAttr(content,'src'));if(!target||!pack.bytesFor(target))b.finding('NCX_TARGET_MISSING','Legacy NCX points to an unavailable resource.',b.ref(ncx.path!),true)}}
+ collectSourceNavigation(b,pack,nav?.path??null,[...items.values()].filter(i=>i.type==='application/x-dtbncx+xml'&&i.path).map(i=>i.path!));
  b.result.metadata.sourcePackageVersion=manifest.classification;b.result.metadata.packagePart=root
  // Ingestion round-trip only: reuse the shared lossless ZIP writer, with no content replacement.
  const preserved=rewriteZipEntries(bytes,new Map()),roundtrip=inspectPackage(preserved,'epub')

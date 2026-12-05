@@ -8,7 +8,7 @@ const nextConfig = {
   // into the standalone output.
   serverExternalPackages: ['tesseract.js', 'tesseract.js-core', 'pdfjs-dist', '@napi-rs/canvas', 'libxml2-wasm'],
   outputFileTracingIncludes: {
-    '/api/**': ['./scripts/math-ocr-worker.py', './models/math/model-lock.json', './scripts/epub-xsd-worker.mjs', './scripts/epub-math-svg-worker.mjs', './node_modules/@mathjax/src/**', './node_modules/@mathjax/mathjax-newcm-font/**', './node_modules/libxml2-wasm/lib/**', './node_modules/libxml2-wasm/package.json'],
+    '/api/**': ['./scripts/math-ocr-worker.py', './models/math/model-lock.json', './scripts/epub-xsd-worker.mjs', './scripts/epub-math-svg-worker.mjs', './scripts/epub-font-worker.py', './scripts/epub-ace-chrome-worker.cjs', './node_modules/@mathjax/src/**', './node_modules/@mathjax/mathjax-newcm-font/**', './node_modules/libxml2-wasm/lib/**', './node_modules/libxml2-wasm/package.json'],
     '/api/alt-text/**': [
       './scripts/math-ocr-worker.py',
       './models/math/model-lock.json',
