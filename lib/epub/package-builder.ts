@@ -14,7 +14,7 @@ import {inspectPackage,safePackagePath} from './package-inspection'
 import {semanticHash,semanticIssues,resolveSemanticImage,semanticNodes,validateSemanticBook,type SemanticBook} from './semantic-book'
 import {renderSemanticChapter,renderBookNavigation,semanticCss,escapeXml,chapterPath,assetPath} from './semantic-render'
 import {sanitizePresentationMathml} from '@/lib/alt-text/math-validation'
-export const EPUB_BUILD_VERSION='2026.12.05.1'
+export const EPUB_BUILD_VERSION='2026.12.06.1'
 export const EPUB_PACKAGE_PROFILES=[{id:'2.0.1',available:true,limitations:['Reflowable text and core images only; EPUB 3 semantics/media/math require declared readable downgrade.','Actual target-reader and accessibility review remains required.']},{id:'3.3',available:true,limitations:['Reflowable semantic XHTML, core image assets and reviewed presentation MathML.','Reviewed reflowable/fixed/mixed layouts; native reader behavior and media overlays require separate review.']},...['3.0','3.0.1','3.1','3.2','3.4-experimental'].map(id=>({id,available:id==='3.4-experimental'&&process.env.EPUB_EXPERIMENTAL_34_BUILD_ENABLED==='true',limitations:[id==='3.4-experimental'?'Candidate draft 2026-12-01; confirmed reader/feature capability is required, never inferred from validator support.':'Historical profile construction is gated; use the supported 3.3 baseline or explicit legacy 2.0.1.']}))]
 export type PackageResource={path:string;bytes:Buffer;mediaType:string;fallbackPath?:string;properties?:string[];mediaOverlayPath?:string}
 /** Canonical UTF-8 names, fixed DOS timestamp, exact first stored mimetype, no extras/descriptors/links. */

@@ -372,9 +372,13 @@
       "prompt": "MISSION:  Act as a senior enterprise EPUB publishing architect and full-stack engineer. Execute ONLY Muenot Publishing standalone website (service.muenot.co.in), EPUB Conversion, P2-T15 — Responsive and accessible UI regression. Implement the smallest production-ready change justified by the existing repository.\nAUDIT & REUSE:  Before acting, inspect actual repository files, prior phase/task documents and relevant existing pages, forms, components, services, APIs, schemas and tests. Record a real “existing page/service → improvement” map with file paths; reuse existing infrastructure and avoid duplicate routes, tables, dashboards or job workflows. If repository or dependencies are unavailable, state the blocker instead of inventing implementation.\nREQUIRED WORK:  1) Run desktop/tablet/mobile and keyboard/screen-reader testing across all new EPUB interface states.2) Fix clipping, contrast, focus, validation messaging, long-page forms and shared component regressions.\nACCEPTANCE:  Evidence includes a11y findings, screenshots and regression results for existing services.\nGUARDRAILS:  Keep existing PDF/XML/HTML and other Publishing services functioning. Client-specific guidelines remain optional at submission; when present, apply relevant approved rules and validate them. Never silently bypass mandatory rules or claim unsupported EPUB/reader capabilities.\nDELIVERABLE & REPORT:  Implement only scoped frontend changes and required existing-contract integration; for v0, keep output UI-only, with backend changes reserved for Codex. Document changed components, interaction states, accessibility checks and regression tests.",
       "evidence": [
         "2026-10-30/P2-T15-responsive-accessibility.md",
-        "2026-10-30/batch-03-report.md"
+        "2026-10-30/batch-03-report.md",
+        "2026-12-07/partial-closure-checkpoint.md"
       ],
-      "batch": 3
+      "batch": 3,
+      "remainingVerification": [
+        "Native screen-reader and remaining responsive/UI-state verification is outstanding; screen reader remains disabled at the user request."
+      ]
     },
     {
       "ordinal": 31,
@@ -744,15 +748,14 @@
       "id": "P4-T15",
       "phase": 4,
       "title": "Default profile when no guidelines",
-      "status": "verification_partial",
+      "status": "implementation_complete",
       "prompt": "MISSION:  Act as a senior enterprise EPUB publishing architect and full-stack engineer. Execute ONLY Muenot Publishing standalone website (service.muenot.co.in), EPUB Conversion, P4-T15 — Default profile when no guidelines. Implement the smallest production-ready change justified by the existing repository.\nAUDIT & REUSE:  Before acting, inspect actual repository files, prior phase/task documents and relevant existing pages, forms, components, services, APIs, schemas and tests. Record a real “existing page/service → improvement” map with file paths; reuse existing infrastructure and avoid duplicate routes, tables, dashboards or job workflows. If repository or dependencies are unavailable, state the blocker instead of inventing implementation.\nREQUIRED WORK:  1) Create versioned default publisher profile based on approved EPUB/accessibility standards and existing service settings.2) Make no-file path fully functional, while preserving later optional guidelines upload and re-evaluation.\nACCEPTANCE:  End-to-end conversion without guidelines succeeds and default choices are auditable.\nGUARDRAILS:  Keep existing PDF/XML/HTML and other Publishing services functioning. Client-specific guidelines remain optional at submission; when present, apply relevant approved rules and validate them. Never silently bypass mandatory rules or claim unsupported EPUB/reader capabilities.\nDELIVERABLE & REPORT:  Implement and test this bounded capability; report changed paths, API/data contracts, security and accessibility considerations, sample fixtures, executed tests, exact results and blockers. Do not start the next task.",
       "phaseDelivery": 4,
       "evidence": [
-        "2026-10-30/P4-T15-standard-profile-without-client-guidelines.md"
+        "2026-10-30/P4-T15-standard-profile-without-client-guidelines.md",
+        "2026-12-07/partial-closure-checkpoint.md"
       ],
-      "remainingVerification": [
-        "Actual end-to-end conversion without client guideline files requires the later conversion engine; intake/default/late-attachment implementation is present."
-      ]
+      "remainingVerification": []
     },
     {
       "ordinal": 61,
@@ -1131,12 +1134,14 @@
       "id": "P7-T02",
       "phase": 7,
       "title": "Automatic conversion pipeline creation",
-      "status": "verification_partial",
+      "status": "implementation_complete",
       "prompt": "MISSION:  Act as a senior enterprise EPUB publishing architect and full-stack engineer. Execute ONLY Muenot Publishing standalone website (service.muenot.co.in), EPUB Conversion, P7-T02 — Automatic conversion pipeline creation. Implement the smallest production-ready change justified by the existing repository.\nAUDIT & REUSE:  Before acting, inspect actual repository files, prior phase/task documents and relevant existing pages, forms, components, services, APIs, schemas and tests. Record a real “existing page/service → improvement” map with file paths; reuse existing infrastructure and avoid duplicate routes, tables, dashboards or job workflows. If repository or dependencies are unavailable, state the blocker instead of inventing implementation.\nREQUIRED WORK:  1) Compose stages from source type, EPUB profile, client rules and required QA checks into one execution graph.2) Reuse queue/workflow services; define checkpointing, failure paths and optional stages.\nACCEPTANCE:  Sample profiles produce expected stage graph without duplicated execution.\nGUARDRAILS:  Keep existing PDF/XML/HTML and other Publishing services functioning. Client-specific guidelines remain optional at submission; when present, apply relevant approved rules and validate them. Never silently bypass mandatory rules or claim unsupported EPUB/reader capabilities.\nDELIVERABLE & REPORT:  Implement and test this bounded capability; report changed paths, API/data contracts, security and accessibility considerations, sample fixtures, executed tests, exact results and blockers. Do not start the next task.",
       "phaseDelivery": 7,
       "evidence": [
-        "2026-12-02/P7-T02-profile-stage-graph.md"
-      ]
+        "2026-12-02/P7-T02-profile-stage-graph.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": []
     },
     {
       "ordinal": 93,
@@ -1251,12 +1256,14 @@
       "id": "P7-T12",
       "phase": 7,
       "title": "Revision requests and change impact",
-      "status": "verification_partial",
+      "status": "implementation_complete",
       "prompt": "MISSION:  Act as a senior enterprise EPUB publishing architect and full-stack engineer. Execute ONLY Muenot Publishing standalone website (service.muenot.co.in), EPUB Conversion, P7-T12 — Revision requests and change impact. Implement the smallest production-ready change justified by the existing repository.\nAUDIT & REUSE:  Before acting, inspect actual repository files, prior phase/task documents and relevant existing pages, forms, components, services, APIs, schemas and tests. Record a real “existing page/service → improvement” map with file paths; reuse existing infrastructure and avoid duplicate routes, tables, dashboards or job workflows. If repository or dependencies are unavailable, state the blocker instead of inventing implementation.\nREQUIRED WORK:  1) Accept client change requests against a specific delivered or preview version and calculate stages to rerun.2) Preserve original output, approvals and billing change events with clear diff.\nACCEPTANCE:  Revision produces new version without destroying prior QA evidence.\nGUARDRAILS:  Keep existing PDF/XML/HTML and other Publishing services functioning. Client-specific guidelines remain optional at submission; when present, apply relevant approved rules and validate them. Never silently bypass mandatory rules or claim unsupported EPUB/reader capabilities.\nDELIVERABLE & REPORT:  Implement and test this bounded capability; report changed paths, API/data contracts, security and accessibility considerations, sample fixtures, executed tests, exact results and blockers. Do not start the next task.",
       "phaseDelivery": 7,
       "evidence": [
-        "2026-12-02/P7-T12-artifact-bound-revision-impact.md"
-      ]
+        "2026-12-02/P7-T12-artifact-bound-revision-impact.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": []
     },
     {
       "ordinal": 103,
@@ -1434,7 +1441,11 @@
       "phaseDelivery": 8,
       "deliveryGroup": "phases-08-09-30-tasks",
       "evidence": [
-        "2026-12-02/P8-T11-reviewed-math-and-symbols.md"
+        "2026-12-02/P8-T11-reviewed-math-and-symbols.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Current-archive equation rendering and edit/source comparison in supported readers still needs a completed retained observation; automated structural checks alone do not close this task."
       ]
     },
     {
@@ -1494,13 +1505,15 @@
       "id": "P9-T01",
       "phase": 9,
       "title": "EPUB 2.0.1 package profile",
-      "status": "verification_partial",
+      "status": "implementation_complete",
       "prompt": "MISSION:  Act as a senior enterprise EPUB publishing architect and full-stack engineer. Execute ONLY Muenot Publishing standalone website (service.muenot.co.in), EPUB Conversion, P9-T01 — EPUB 2.0.1 package profile. Implement the smallest production-ready change justified by the existing repository.\nAUDIT & REUSE:  Before acting, inspect actual repository files, prior phase/task documents and relevant existing pages, forms, components, services, APIs, schemas and tests. Record a real “existing page/service → improvement” map with file paths; reuse existing infrastructure and avoid duplicate routes, tables, dashboards or job workflows. If repository or dependencies are unavailable, state the blocker instead of inventing implementation.\nREQUIRED WORK:  1) Implement or extend controlled EPUB 2 OPF/NCX package generation compatible with lawful legacy requirements.2) Handle manifest/spine, guide, supported resources and downgrade loss reports without claiming EPUB 3-only features work.\nACCEPTANCE:  Validate representative EPUB 2 files using version-appropriate EPUBCheck profile and reader tests.\nGUARDRAILS:  Keep existing PDF/XML/HTML and other Publishing services functioning. Client-specific guidelines remain optional at submission; when present, apply relevant approved rules and validate them. Never silently bypass mandatory rules or claim unsupported EPUB/reader capabilities. Verify current W3C/EPUBCheck specifications and target-reader limitations before promising compatibility; treat EPUB 3.4 and Accessibility 1.2 as candidate profiles until their status changes.\nDELIVERABLE & REPORT:  Implement and test this bounded capability; report changed paths, API/data contracts, security and accessibility considerations, sample fixtures, executed tests, exact results and blockers. Do not start the next task.",
       "phaseDelivery": 9,
       "deliveryGroup": "phases-08-09-30-tasks",
       "evidence": [
-        "2026-12-02/P9-T01-legacy-epub201-package.md"
-      ]
+        "2026-12-02/P9-T01-legacy-epub201-package.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": []
     },
     {
       "ordinal": 122,
@@ -1546,13 +1559,15 @@
       "id": "P9-T05",
       "phase": 9,
       "title": "mimetype and container.xml generation",
-      "status": "verification_partial",
+      "status": "implementation_complete",
       "prompt": "MISSION:  Act as a senior enterprise EPUB publishing architect and full-stack engineer. Execute ONLY Muenot Publishing standalone website (service.muenot.co.in), EPUB Conversion, P9-T05 — mimetype and container.xml generation. Implement the smallest production-ready change justified by the existing repository.\nAUDIT & REUSE:  Before acting, inspect actual repository files, prior phase/task documents and relevant existing pages, forms, components, services, APIs, schemas and tests. Record a real “existing page/service → improvement” map with file paths; reuse existing infrastructure and avoid duplicate routes, tables, dashboards or job workflows. If repository or dependencies are unavailable, state the blocker instead of inventing implementation.\nREQUIRED WORK:  1) Write uncompressed exact mimetype entry and META-INF/container.xml pointing to valid root package documents.2) Support approved multiple rootfiles only when genuine rendition design requires it.\nACCEPTANCE:  Package opening works in validators and reference readers; wrong case/path fails tests.\nGUARDRAILS:  Keep existing PDF/XML/HTML and other Publishing services functioning. Client-specific guidelines remain optional at submission; when present, apply relevant approved rules and validate them. Never silently bypass mandatory rules or claim unsupported EPUB/reader capabilities. Verify current W3C/EPUBCheck specifications and target-reader limitations before promising compatibility; treat EPUB 3.4 and Accessibility 1.2 as candidate profiles until their status changes.\nDELIVERABLE & REPORT:  Implement and test this bounded capability; report changed paths, API/data contracts, security and accessibility considerations, sample fixtures, executed tests, exact results and blockers. Do not start the next task.",
       "phaseDelivery": 9,
       "deliveryGroup": "phases-08-09-30-tasks",
       "evidence": [
-        "2026-12-02/P9-T05-mimetype-container-and-rootfile.md"
-      ]
+        "2026-12-02/P9-T05-mimetype-container-and-rootfile.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": []
     },
     {
       "ordinal": 126,
@@ -1603,7 +1618,11 @@
       "phaseDelivery": 9,
       "deliveryGroup": "phases-08-09-30-tasks",
       "evidence": [
-        "2026-12-02/P9-T09-accessible-epub3-navigation.md"
+        "2026-12-02/P9-T09-accessible-epub3-navigation.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual assistive-technology EPUB 3 navigation and landmark announcement remains unverified."
       ]
     },
     {
@@ -1616,7 +1635,11 @@
       "phaseDelivery": 9,
       "deliveryGroup": "phases-08-09-30-tasks",
       "evidence": [
-        "2026-12-02/P9-T10-ncx-and-legacy-guide.md"
+        "2026-12-02/P9-T10-ncx-and-legacy-guide.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Complete legacy guide/page-landmark traversal and cross-reader behavior remain unverified beyond successful NCX opening."
       ]
     },
     {
@@ -1715,13 +1738,15 @@
       "id": "P10-T03",
       "phase": 10,
       "title": "Responsive CSS generation",
-      "status": "verification_partial",
+      "status": "implementation_complete",
       "prompt": "MISSION:  Act as a senior enterprise EPUB publishing architect and full-stack engineer. Execute ONLY Muenot Publishing standalone website (service.muenot.co.in), EPUB Conversion, P10-T03 — Responsive CSS generation. Implement the smallest production-ready change justified by the existing repository.\nAUDIT & REUSE:  Before acting, inspect actual repository files, prior phase/task documents and relevant existing pages, forms, components, services, APIs, schemas and tests. Record a real “existing page/service → improvement” map with file paths; reuse existing infrastructure and avoid duplicate routes, tables, dashboards or job workflows. If repository or dependencies are unavailable, state the blocker instead of inventing implementation.\nREQUIRED WORK:  1) Generate EPUB-compatible responsive styles for text/images/tables using conservative property support.2) Separate presentation from content and support per-publisher overrides with safe fallback.\nACCEPTANCE:  Tested reader profiles retain legible layout and no unsupported CSS breaks reading.\nGUARDRAILS:  Keep existing PDF/XML/HTML and other Publishing services functioning. Client-specific guidelines remain optional at submission; when present, apply relevant approved rules and validate them. Never silently bypass mandatory rules or claim unsupported EPUB/reader capabilities.\nDELIVERABLE & REPORT:  Implement and test this bounded capability; report changed paths, API/data contracts, security and accessibility considerations, sample fixtures, executed tests, exact results and blockers. Do not start the next task.",
       "phaseDelivery": 10,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P10-T03-conservative-responsive-css.md"
-      ]
+        "2026-12-02/P10-T03-conservative-responsive-css.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": []
     },
     {
       "ordinal": 139,
@@ -1772,7 +1797,11 @@
       "phaseDelivery": 10,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P10-T07-semantic-nested-list-labels.md"
+        "2026-12-02/P10-T07-semantic-nested-list-labels.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Nested list hierarchy announcements and keyboard/assistive-technology reading require a retained reader test."
       ]
     },
     {
@@ -1811,7 +1840,11 @@
       "phaseDelivery": 10,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P10-T10-cross-chapter-note-reading-flow.md"
+        "2026-12-02/P10-T10-cross-chapter-note-reading-flow.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Note/backlink focus return and screen-reader behavior require actual assistive-technology verification."
       ]
     },
     {
@@ -1876,7 +1909,11 @@
       "phaseDelivery": 10,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P10-T15-representative-reflowable-regression.md"
+        "2026-12-02/P10-T15-representative-reflowable-regression.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Five web-reader reflow profiles are observed, but the complete end-to-end regression matrix including assistive technology is unfinished."
       ]
     },
     {
@@ -1902,7 +1939,11 @@
       "phaseDelivery": 11,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P11-T02-stable-prepaginated-pages.md"
+        "2026-12-02/P11-T02-stable-prepaginated-pages.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task."
       ]
     },
     {
@@ -1967,7 +2008,11 @@
       "phaseDelivery": 11,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P11-T07-source-coordinate-and-idml-provenance.md"
+        "2026-12-02/P11-T07-source-coordinate-and-idml-provenance.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task."
       ]
     },
     {
@@ -1993,7 +2038,11 @@
       "phaseDelivery": 11,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P11-T09-picture-book-page-workflow.md"
+        "2026-12-02/P11-T09-picture-book-page-workflow.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task."
       ]
     },
     {
@@ -2006,7 +2055,11 @@
       "phaseDelivery": 11,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P11-T10-graphic-page-sequence-and-rtl.md"
+        "2026-12-02/P11-T10-graphic-page-sequence-and-rtl.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task."
       ]
     },
     {
@@ -2032,7 +2085,11 @@
       "phaseDelivery": 11,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P11-T12-mixed-spine-rendering-policies.md"
+        "2026-12-02/P11-T12-mixed-spine-rendering-policies.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "EPUB.js rewrites the mixed-layout fixture viewport and overflows the fixed page. A capable target reader must verify per-spine rendition behavior; this is not a pass."
       ]
     },
     {
@@ -2058,7 +2115,11 @@
       "phaseDelivery": 11,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P11-T14-fixed-artwork-quality-and-size.md"
+        "2026-12-02/P11-T14-fixed-artwork-quality-and-size.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task."
       ]
     },
     {
@@ -2071,7 +2132,11 @@
       "phaseDelivery": 11,
       "deliveryGroup": "phases-10-11-30-tasks",
       "evidence": [
-        "2026-12-02/P11-T15-visual-source-overlay-release-gates.md"
+        "2026-12-02/P11-T15-visual-source-overlay-release-gates.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task."
       ]
     },
     {
@@ -2084,7 +2149,11 @@
       "phaseDelivery": 12,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P12-T01-reviewed-audio.md"
+        "2026-12-04/P12-T01-reviewed-audio.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running."
       ]
     },
     {
@@ -2097,7 +2166,11 @@
       "phaseDelivery": 12,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P12-T02-video-and-captions.md"
+        "2026-12-04/P12-T02-video-and-captions.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running."
       ]
     },
     {
@@ -2110,7 +2183,11 @@
       "phaseDelivery": 12,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P12-T03-codec-fallback-policy.md"
+        "2026-12-04/P12-T03-codec-fallback-policy.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running."
       ]
     },
     {
@@ -2123,7 +2200,11 @@
       "phaseDelivery": 12,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P12-T04-reviewed-smil.md"
+        "2026-12-04/P12-T04-reviewed-smil.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running."
       ]
     },
     {
@@ -2136,7 +2217,11 @@
       "phaseDelivery": 12,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P12-T05-sentence-alignment.md"
+        "2026-12-04/P12-T05-sentence-alignment.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running."
       ]
     },
     {
@@ -2149,7 +2234,11 @@
       "phaseDelivery": 12,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P12-T06-word-timing-and-fallback.md"
+        "2026-12-04/P12-T06-word-timing-and-fallback.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running."
       ]
     },
     {
@@ -2162,7 +2251,11 @@
       "phaseDelivery": 12,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P12-T07-read-aloud-state.md"
+        "2026-12-04/P12-T07-read-aloud-state.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running."
       ]
     },
     {
@@ -2175,7 +2268,11 @@
       "phaseDelivery": 12,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P12-T08-segment-lineage.md"
+        "2026-12-04/P12-T08-segment-lineage.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running."
       ]
     },
     {
@@ -2292,7 +2389,11 @@
       "phaseDelivery": 13,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P13-T02-mathml-preparation.md"
+        "2026-12-04/P13-T02-mathml-preparation.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Qualified math/science/source-content comparison remains absent. Preserved source, generated markup and structural validation do not establish specialist correctness."
       ]
     },
     {
@@ -2305,7 +2406,11 @@
       "phaseDelivery": 13,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P13-T03-local-static-math.md"
+        "2026-12-04/P13-T03-local-static-math.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Current MathML/SVG/text fallback source comparison across supported reader profiles still requires a completed observation; do not reuse the earlier stale-CSP archive observation."
       ]
     },
     {
@@ -2331,7 +2436,11 @@
       "phaseDelivery": 13,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P13-T05-accessible-math-review.md"
+        "2026-12-04/P13-T05-accessible-math-review.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation."
       ]
     },
     {
@@ -2344,7 +2453,11 @@
       "phaseDelivery": 13,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P13-T06-chemical-source-preservation.md"
+        "2026-12-04/P13-T06-chemical-source-preservation.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Qualified math/science/source-content comparison remains absent. Preserved source, generated markup and structural validation do not establish specialist correctness."
       ]
     },
     {
@@ -2357,7 +2470,11 @@
       "phaseDelivery": 13,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P13-T07-physics-notation-and-units.md"
+        "2026-12-04/P13-T07-physics-notation-and-units.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Qualified math/science/source-content comparison remains absent. Preserved source, generated markup and structural validation do not establish specialist correctness."
       ]
     },
     {
@@ -2383,7 +2500,11 @@
       "phaseDelivery": 13,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P13-T09-scientific-figure-source-data.md"
+        "2026-12-04/P13-T09-scientific-figure-source-data.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Qualified math/science/source-content comparison remains absent. Preserved source, generated markup and structural validation do not establish specialist correctness."
       ]
     },
     {
@@ -2422,7 +2543,11 @@
       "phaseDelivery": 13,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P13-T12-multilingual-terms.md"
+        "2026-12-04/P13-T12-multilingual-terms.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation."
       ]
     },
     {
@@ -2448,7 +2573,11 @@
       "phaseDelivery": 13,
       "deliveryGroup": "phases-12-13-30-tasks",
       "evidence": [
-        "2026-12-04/P13-T14-academic-source-evidence.md"
+        "2026-12-04/P13-T14-academic-source-evidence.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Full representative schema-specific JATS/BITS publication acceptance is outstanding; bounded existing adapter/XSD checks do not establish full-schema support."
       ]
     },
     {
@@ -2526,7 +2655,11 @@
       "phaseDelivery": 14,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P14-T05-logical-reading-order.md"
+        "2026-12-05/P14-T05-logical-reading-order.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation."
       ]
     },
     {
@@ -2539,7 +2672,11 @@
       "phaseDelivery": 14,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P14-T06-navigation-preservation.md"
+        "2026-12-05/P14-T06-navigation-preservation.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation."
       ]
     },
     {
@@ -2565,7 +2702,11 @@
       "phaseDelivery": 14,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P14-T08-navigable-long-descriptions.md"
+        "2026-12-05/P14-T08-navigable-long-descriptions.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Qualified math/science/source-content comparison remains absent. Preserved source, generated markup and structural validation do not establish specialist correctness."
       ]
     },
     {
@@ -2578,7 +2719,11 @@
       "phaseDelivery": 14,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P14-T09-table-relationships.md"
+        "2026-12-05/P14-T09-table-relationships.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation."
       ]
     },
     {
@@ -2591,7 +2736,11 @@
       "phaseDelivery": 14,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P14-T10-math-accessibility.md"
+        "2026-12-05/P14-T10-math-accessibility.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation."
       ]
     },
     {
@@ -2617,7 +2766,11 @@
       "phaseDelivery": 14,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P14-T12-visual-accessibility.md"
+        "2026-12-05/P14-T12-visual-accessibility.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Comprehensive contrast, non-color cues and fixed-layout alternatives still require manual content-specific assessment."
       ]
     },
     {
@@ -2656,7 +2809,11 @@
       "phaseDelivery": 14,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P14-T15-ace-and-human-signoff.md"
+        "2026-12-05/P14-T15-ace-and-human-signoff.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "A trained accessibility reviewer must complete the output-bound manual assessment; automated Ace cannot supply this signoff."
       ]
     },
     {
@@ -2708,7 +2865,11 @@
       "phaseDelivery": 15,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P15-T04-rtl-profiles.md"
+        "2026-12-05/P15-T04-rtl-profiles.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Qualified native RTL proof remains absent."
       ]
     },
     {
@@ -2734,7 +2895,11 @@
       "phaseDelivery": 15,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P15-T06-devanagari.md"
+        "2026-12-05/P15-T06-devanagari.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Qualified Devanagari source/output and shaping comparison remains absent despite real embedded-font web-reader evidence."
       ]
     },
     {
@@ -2747,7 +2912,11 @@
       "phaseDelivery": 15,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P15-T07-regional-scripts.md"
+        "2026-12-05/P15-T07-regional-scripts.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Qualified seven-regional-language source/output proof remains absent."
       ]
     },
     {
@@ -2760,7 +2929,11 @@
       "phaseDelivery": 15,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P15-T08-cjk-profiles.md"
+        "2026-12-05/P15-T08-cjk-profiles.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Qualified CJK glyph/source reading proof remains absent."
       ]
     },
     {
@@ -2768,13 +2941,15 @@
       "id": "P15-T09",
       "phase": 15,
       "title": "Vertical writing and ruby annotations",
-      "status": "verification_partial",
+      "status": "implementation_complete",
       "prompt": "MISSION:  Act as a senior enterprise EPUB publishing architect and full-stack engineer. Execute ONLY Muenot Publishing standalone website (service.muenot.co.in), EPUB Conversion, P15-T09 — Vertical writing and ruby annotations. Implement the smallest production-ready change justified by the existing repository.\nAUDIT & REUSE:  Before acting, inspect actual repository files, prior phase/task documents and relevant existing pages, forms, components, services, APIs, schemas and tests. Record a real “existing page/service → improvement” map with file paths; reuse existing infrastructure and avoid duplicate routes, tables, dashboards or job workflows. If repository or dependencies are unavailable, state the blocker instead of inventing implementation.\nREQUIRED WORK:  1) Implement writing-mode, ruby glosses, emphasis marks and vertical punctuation where supported.2) Provide safe fallbacks and document platform limitations for vertical Japanese/Chinese books.\nACCEPTANCE:  Vertical-text fixtures validate and are manually checked in supported readers.\nGUARDRAILS:  Keep existing PDF/XML/HTML and other Publishing services functioning. Client-specific guidelines remain optional at submission; when present, apply relevant approved rules and validate them. Never silently bypass mandatory rules or claim unsupported EPUB/reader capabilities.\nDELIVERABLE & REPORT:  Implement and test this bounded capability; report changed paths, API/data contracts, security and accessibility considerations, sample fixtures, executed tests, exact results and blockers. Do not start the next task.",
       "phaseDelivery": 15,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P15-T09-vertical-ruby.md"
-      ]
+        "2026-12-05/P15-T09-vertical-ruby.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": []
     },
     {
       "ordinal": 220,
@@ -2794,13 +2969,15 @@
       "id": "P15-T11",
       "phase": 15,
       "title": "Font embedding subsetting and fallback",
-      "status": "verification_partial",
+      "status": "implementation_complete",
       "prompt": "MISSION:  Act as a senior enterprise EPUB publishing architect and full-stack engineer. Execute ONLY Muenot Publishing standalone website (service.muenot.co.in), EPUB Conversion, P15-T11 — Font embedding subsetting and fallback. Implement the smallest production-ready change justified by the existing repository.\nAUDIT & REUSE:  Before acting, inspect actual repository files, prior phase/task documents and relevant existing pages, forms, components, services, APIs, schemas and tests. Record a real “existing page/service → improvement” map with file paths; reuse existing infrastructure and avoid duplicate routes, tables, dashboards or job workflows. If repository or dependencies are unavailable, state the blocker instead of inventing implementation.\nREQUIRED WORK:  1) Build approved font bundles/subsets with correct Unicode coverage, weight/style mapping and fallback chains.2) Check EPUB profiles, file-size impact and glyph missing warnings.\nACCEPTANCE:  Fonts display on reference readers without tofu or style substitution surprises.\nGUARDRAILS:  Keep existing PDF/XML/HTML and other Publishing services functioning. Client-specific guidelines remain optional at submission; when present, apply relevant approved rules and validate them. Never silently bypass mandatory rules or claim unsupported EPUB/reader capabilities.\nDELIVERABLE & REPORT:  Implement and test this bounded capability; report changed paths, API/data contracts, security and accessibility considerations, sample fixtures, executed tests, exact results and blockers. Do not start the next task.",
       "phaseDelivery": 15,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P15-T11-font-bundles.md"
-      ]
+        "2026-12-05/P15-T11-font-bundles.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": []
     },
     {
       "ordinal": 222,
@@ -2825,7 +3002,11 @@
       "phaseDelivery": 15,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P15-T13-parallel-text.md"
+        "2026-12-05/P15-T13-parallel-text.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Bilingual switch announcements and reading order need actual assistive-technology verification."
       ]
     },
     {
@@ -2851,7 +3032,11 @@
       "phaseDelivery": 15,
       "deliveryGroup": "phases-14-15-30-tasks",
       "evidence": [
-        "2026-12-05/P15-T15-native-proof-packs.md"
+        "2026-12-05/P15-T15-native-proof-packs.md",
+        "2026-12-07/partial-closure-checkpoint.md"
+      ],
+      "remainingVerification": [
+        "Qualified native-language proof packs are absent; the user confirmed no reviewer reports are available."
       ]
     },
     {

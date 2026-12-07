@@ -1,0 +1,573 @@
+{
+  "reviewedOn": "2026-12-07",
+  "observedOn": "2026-12-06",
+  "sourceSha256": "bc52ba4dd650ba6febc96bdb2ff327c36802ac8b04ac6e95deac17a1af54f0d5",
+  "reviewed": 51,
+  "closed": 8,
+  "remaining": 43,
+  "screenReader": "disabled at user request; no AT acceptance inferred",
+  "tasks": [
+    {
+      "ordinal": 30,
+      "id": "P2-T15",
+      "title": "Responsive and accessible UI regression",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Native screen-reader and remaining responsive/UI-state verification is outstanding; screen reader remains disabled at the user request.",
+      "priorEvidence": [
+        "2026-10-30/P2-T15-responsive-accessibility.md",
+        "2026-10-30/batch-03-report.md"
+      ]
+    },
+    {
+      "ordinal": 60,
+      "id": "P4-T15",
+      "title": "Default profile when no guidelines",
+      "previousStatus": "verification_partial",
+      "status": "implementation_complete",
+      "acceptanceEvidence": "Real owned HTML normalization, standard profile resolution without any client-file query, approved model packaging, EPUBCheck and Ace pass on original and revised publications. Default profile version and compliance not_applicable are retained in exact-output evidence.",
+      "priorEvidence": [
+        "2026-10-30/P4-T15-standard-profile-without-client-guidelines.md"
+      ]
+    },
+    {
+      "ordinal": 92,
+      "id": "P7-T02",
+      "title": "Automatic conversion pipeline creation",
+      "previousStatus": "verification_partial",
+      "status": "implementation_complete",
+      "acceptanceEvidence": "Current approved-model build jobs now feed the existing execution graph. Tests cover dependency gates, exact source/model/plan/rule binding, completed/failed/running jobs, stale retry rejection and no reuse of obsolete output. Full automatic source-to-delivery execution is still unavailable.",
+      "priorEvidence": [
+        "2026-12-02/P7-T02-profile-stage-graph.md"
+      ]
+    },
+    {
+      "ordinal": 102,
+      "id": "P7-T12",
+      "title": "Revision requests and change impact",
+      "previousStatus": "verification_partial",
+      "status": "implementation_complete",
+      "acceptanceEvidence": "Artifact-bound revision tests retain original output, prior QA/approval and old quote approval while invalidating affected current proofs and new quote approval. Actual original/revised publications have different source/output hashes and separately passing validators. No charged fixture or external billing transaction exists; financial execution is not claimed.",
+      "priorEvidence": [
+        "2026-12-02/P7-T12-artifact-bound-revision-impact.md"
+      ]
+    },
+    {
+      "ordinal": 116,
+      "id": "P8-T11",
+      "title": "Equation formula and special character editor",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Current-archive equation rendering and edit/source comparison in supported readers still needs a completed retained observation; automated structural checks alone do not close this task.",
+      "priorEvidence": [
+        "2026-12-02/P8-T11-reviewed-math-and-symbols.md"
+      ]
+    },
+    {
+      "ordinal": 121,
+      "id": "P9-T01",
+      "title": "EPUB 2.0.1 package profile",
+      "previousStatus": "verification_partial",
+      "status": "implementation_complete",
+      "acceptanceEvidence": "Real EPUB 2.0.1 simple and complex archives pass the version-appropriate EPUBCheck and open through EPUB.js archive/OPF/NCX parsing. Chapter navigation, table, note/return labels, raster fallbacks and readable math text were observed. No EPUB 3-only feature parity is claimed.",
+      "priorEvidence": [
+        "2026-12-02/P9-T01-legacy-epub201-package.md"
+      ]
+    },
+    {
+      "ordinal": 125,
+      "id": "P9-T05",
+      "title": "mimetype and container.xml generation",
+      "previousStatus": "verification_partial",
+      "status": "implementation_complete",
+      "acceptanceEvidence": "Actual ZIP mimetype/container/rootfile packages pass EPUBCheck and open in EPUB.js for EPUB 2 and EPUB 3. Existing malformed case/path and duplicate/rootfile safety tests remain passing. No multiple-rootfile rendition is invented.",
+      "priorEvidence": [
+        "2026-12-02/P9-T05-mimetype-container-and-rootfile.md"
+      ]
+    },
+    {
+      "ordinal": 129,
+      "id": "P9-T09",
+      "title": "EPUB 3 XHTML navigation document",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual assistive-technology EPUB 3 navigation and landmark announcement remains unverified.",
+      "priorEvidence": [
+        "2026-12-02/P9-T09-accessible-epub3-navigation.md"
+      ]
+    },
+    {
+      "ordinal": 130,
+      "id": "P9-T10",
+      "title": "EPUB 2 NCX and legacy guide",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Complete legacy guide/page-landmark traversal and cross-reader behavior remain unverified beyond successful NCX opening.",
+      "priorEvidence": [
+        "2026-12-02/P9-T10-ncx-and-legacy-guide.md"
+      ]
+    },
+    {
+      "ordinal": 138,
+      "id": "P10-T03",
+      "title": "Responsive CSS generation",
+      "previousStatus": "verification_partial",
+      "status": "implementation_complete",
+      "acceptanceEvidence": "Five real generated genre archives were observed at 320px reader width and 400% (64px) text, including contrast theme. Body content widths equal scroll widths; packaged CSS/images load after allowing reader-owned blob resource URLs. A 15px outer reader scrollbar overflow is recorded separately.",
+      "priorEvidence": [
+        "2026-12-02/P10-T03-conservative-responsive-css.md"
+      ]
+    },
+    {
+      "ordinal": 142,
+      "id": "P10-T07",
+      "title": "Ordered unordered nested lists",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Nested list hierarchy announcements and keyboard/assistive-technology reading require a retained reader test.",
+      "priorEvidence": [
+        "2026-12-02/P10-T07-semantic-nested-list-labels.md"
+      ]
+    },
+    {
+      "ordinal": 145,
+      "id": "P10-T10",
+      "title": "Footnotes endnotes and cross-reference rendering",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Note/backlink focus return and screen-reader behavior require actual assistive-technology verification.",
+      "priorEvidence": [
+        "2026-12-02/P10-T10-cross-chapter-note-reading-flow.md"
+      ]
+    },
+    {
+      "ordinal": 150,
+      "id": "P10-T15",
+      "title": "Reflowable end-to-end regression suite",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Five web-reader reflow profiles are observed, but the complete end-to-end regression matrix including assistive technology is unfinished.",
+      "priorEvidence": [
+        "2026-12-02/P10-T15-representative-reflowable-regression.md"
+      ]
+    },
+    {
+      "ordinal": 152,
+      "id": "P11-T02",
+      "title": "Pre-paginated page generation",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task.",
+      "priorEvidence": [
+        "2026-12-02/P11-T02-stable-prepaginated-pages.md"
+      ]
+    },
+    {
+      "ordinal": 157,
+      "id": "P11-T07",
+      "title": "Print-page coordinate reconstruction",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task.",
+      "priorEvidence": [
+        "2026-12-02/P11-T07-source-coordinate-and-idml-provenance.md"
+      ]
+    },
+    {
+      "ordinal": 159,
+      "id": "P11-T09",
+      "title": "Children's picture book layouts",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task.",
+      "priorEvidence": [
+        "2026-12-02/P11-T09-picture-book-page-workflow.md"
+      ]
+    },
+    {
+      "ordinal": 160,
+      "id": "P11-T10",
+      "title": "Comics manga and graphic novels",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task.",
+      "priorEvidence": [
+        "2026-12-02/P11-T10-graphic-page-sequence-and-rtl.md"
+      ]
+    },
+    {
+      "ordinal": 162,
+      "id": "P11-T12",
+      "title": "Mixed fixed and reflowable spine",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "EPUB.js rewrites the mixed-layout fixture viewport and overflows the fixed page. A capable target reader must verify per-spine rendition behavior; this is not a pass.",
+      "priorEvidence": [
+        "2026-12-02/P11-T12-mixed-spine-rendering-policies.md"
+      ]
+    },
+    {
+      "ordinal": 164,
+      "id": "P11-T14",
+      "title": "Fixed layout compression and quality",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task.",
+      "priorEvidence": [
+        "2026-12-02/P11-T14-fixed-artwork-quality-and-size.md"
+      ]
+    },
+    {
+      "ordinal": 165,
+      "id": "P11-T15",
+      "title": "Fixed and mixed visual fidelity regression",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Representative source/output page comparison in supported fixed-layout readers is unfinished. Geometry diagnostics do not establish source fidelity, touch, narration or visual acceptance required by this task.",
+      "priorEvidence": [
+        "2026-12-02/P11-T15-visual-source-overlay-release-gates.md"
+      ]
+    },
+    {
+      "ordinal": 166,
+      "id": "P12-T01",
+      "title": "Embedded audio assets",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running.",
+      "priorEvidence": [
+        "2026-12-04/P12-T01-reviewed-audio.md"
+      ]
+    },
+    {
+      "ordinal": 167,
+      "id": "P12-T02",
+      "title": "Embedded video assets",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running.",
+      "priorEvidence": [
+        "2026-12-04/P12-T02-video-and-captions.md"
+      ]
+    },
+    {
+      "ordinal": 168,
+      "id": "P12-T03",
+      "title": "Media codecs and fallback selection",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running.",
+      "priorEvidence": [
+        "2026-12-04/P12-T03-codec-fallback-policy.md"
+      ]
+    },
+    {
+      "ordinal": 169,
+      "id": "P12-T04",
+      "title": "SMIL Media Overlay generation",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running.",
+      "priorEvidence": [
+        "2026-12-04/P12-T04-reviewed-smil.md"
+      ]
+    },
+    {
+      "ordinal": 170,
+      "id": "P12-T05",
+      "title": "Sentence-level synchronized narration",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running.",
+      "priorEvidence": [
+        "2026-12-04/P12-T05-sentence-alignment.md"
+      ]
+    },
+    {
+      "ordinal": 171,
+      "id": "P12-T06",
+      "title": "Word-level synchronization where supported",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running.",
+      "priorEvidence": [
+        "2026-12-04/P12-T06-word-timing-and-fallback.md"
+      ]
+    },
+    {
+      "ordinal": 172,
+      "id": "P12-T07",
+      "title": "Read-aloud highlighting behavior",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running.",
+      "priorEvidence": [
+        "2026-12-04/P12-T07-read-aloud-state.md"
+      ]
+    },
+    {
+      "ordinal": 173,
+      "id": "P12-T08",
+      "title": "Narration segmentation and asset management",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual media playback, timing/highlighting/follow-focus or codec fallback acceptance in target readers is unfinished. Structural SMIL/media checks do not establish audible or visual synchronization; no screen reader is running.",
+      "priorEvidence": [
+        "2026-12-04/P12-T08-segment-lineage.md"
+      ]
+    },
+    {
+      "ordinal": 182,
+      "id": "P13-T02",
+      "title": "Semantic MathML generation",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Qualified math/science/source-content comparison remains absent. Preserved source, generated markup and structural validation do not establish specialist correctness.",
+      "priorEvidence": [
+        "2026-12-04/P13-T02-mathml-preparation.md"
+      ]
+    },
+    {
+      "ordinal": 183,
+      "id": "P13-T03",
+      "title": "Math rendering fallbacks",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Current MathML/SVG/text fallback source comparison across supported reader profiles still requires a completed observation; do not reuse the earlier stale-CSP archive observation.",
+      "priorEvidence": [
+        "2026-12-04/P13-T03-local-static-math.md"
+      ]
+    },
+    {
+      "ordinal": 185,
+      "id": "P13-T05",
+      "title": "Accessible math and speech descriptions",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation.",
+      "priorEvidence": [
+        "2026-12-04/P13-T05-accessible-math-review.md"
+      ]
+    },
+    {
+      "ordinal": 186,
+      "id": "P13-T06",
+      "title": "Chemistry reactions and molecular notation",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Qualified math/science/source-content comparison remains absent. Preserved source, generated markup and structural validation do not establish specialist correctness.",
+      "priorEvidence": [
+        "2026-12-04/P13-T06-chemical-source-preservation.md"
+      ]
+    },
+    {
+      "ordinal": 187,
+      "id": "P13-T07",
+      "title": "Physics symbols units and notation",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Qualified math/science/source-content comparison remains absent. Preserved source, generated markup and structural validation do not establish specialist correctness.",
+      "priorEvidence": [
+        "2026-12-04/P13-T07-physics-notation-and-units.md"
+      ]
+    },
+    {
+      "ordinal": 189,
+      "id": "P13-T09",
+      "title": "Scientific figures graphs and diagrams",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Qualified math/science/source-content comparison remains absent. Preserved source, generated markup and structural validation do not establish specialist correctness.",
+      "priorEvidence": [
+        "2026-12-04/P13-T09-scientific-figure-source-data.md"
+      ]
+    },
+    {
+      "ordinal": 192,
+      "id": "P13-T12",
+      "title": "Glossary index and abbreviation navigation",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation.",
+      "priorEvidence": [
+        "2026-12-04/P13-T12-multilingual-terms.md"
+      ]
+    },
+    {
+      "ordinal": 194,
+      "id": "P13-T14",
+      "title": "JATS BITS academic semantics",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Full representative schema-specific JATS/BITS publication acceptance is outstanding; bounded existing adapter/XSD checks do not establish full-schema support.",
+      "priorEvidence": [
+        "2026-12-04/P13-T14-academic-source-evidence.md"
+      ]
+    },
+    {
+      "ordinal": 200,
+      "id": "P14-T05",
+      "title": "Logical reading order and headings",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation.",
+      "priorEvidence": [
+        "2026-12-05/P14-T05-logical-reading-order.md"
+      ]
+    },
+    {
+      "ordinal": 201,
+      "id": "P14-T06",
+      "title": "Navigation landmarks and page navigation",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation.",
+      "priorEvidence": [
+        "2026-12-05/P14-T06-navigation-preservation.md"
+      ]
+    },
+    {
+      "ordinal": 203,
+      "id": "P14-T08",
+      "title": "Long descriptions for complex visuals",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Qualified math/science/source-content comparison remains absent. Preserved source, generated markup and structural validation do not establish specialist correctness.",
+      "priorEvidence": [
+        "2026-12-05/P14-T08-navigable-long-descriptions.md"
+      ]
+    },
+    {
+      "ordinal": 204,
+      "id": "P14-T09",
+      "title": "Accessible tables and relationships",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation.",
+      "priorEvidence": [
+        "2026-12-05/P14-T09-table-relationships.md"
+      ]
+    },
+    {
+      "ordinal": 205,
+      "id": "P14-T10",
+      "title": "Accessible equations and MathML",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Actual reader/assistive-technology acceptance required by this task remains unverified. Automated structural and validator checks do not replace the missing manual observation.",
+      "priorEvidence": [
+        "2026-12-05/P14-T10-math-accessibility.md"
+      ]
+    },
+    {
+      "ordinal": 207,
+      "id": "P14-T12",
+      "title": "Contrast resizing and noncolor cues",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Comprehensive contrast, non-color cues and fixed-layout alternatives still require manual content-specific assessment.",
+      "priorEvidence": [
+        "2026-12-05/P14-T12-visual-accessibility.md"
+      ]
+    },
+    {
+      "ordinal": 210,
+      "id": "P14-T15",
+      "title": "Ace automated and human accessibility signoff",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "A trained accessibility reviewer must complete the output-bound manual assessment; automated Ace cannot supply this signoff.",
+      "priorEvidence": [
+        "2026-12-05/P14-T15-ace-and-human-signoff.md"
+      ]
+    },
+    {
+      "ordinal": 214,
+      "id": "P15-T04",
+      "title": "RTL Arabic Urdu Hebrew Persian layout",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Qualified native RTL proof remains absent.",
+      "priorEvidence": [
+        "2026-12-05/P15-T04-rtl-profiles.md"
+      ]
+    },
+    {
+      "ordinal": 216,
+      "id": "P15-T06",
+      "title": "Devanagari Hindi Marathi Sanskrit support",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Qualified Devanagari source/output and shaping comparison remains absent despite real embedded-font web-reader evidence.",
+      "priorEvidence": [
+        "2026-12-05/P15-T06-devanagari.md"
+      ]
+    },
+    {
+      "ordinal": 217,
+      "id": "P15-T07",
+      "title": "Indian regional-script typography",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Qualified seven-regional-language source/output proof remains absent.",
+      "priorEvidence": [
+        "2026-12-05/P15-T07-regional-scripts.md"
+      ]
+    },
+    {
+      "ordinal": 218,
+      "id": "P15-T08",
+      "title": "CJK character support",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Qualified CJK glyph/source reading proof remains absent.",
+      "priorEvidence": [
+        "2026-12-05/P15-T08-cjk-profiles.md"
+      ]
+    },
+    {
+      "ordinal": 219,
+      "id": "P15-T09",
+      "title": "Vertical writing and ruby annotations",
+      "previousStatus": "verification_partial",
+      "status": "implementation_complete",
+      "acceptanceEvidence": "Actual Japanese vertical EPUB 3 validates and was visually checked in EPUB.js paginated mode: vertical-rl, inline ltr, RTL page progression, visible top-right Kanji and ruby. Actual EPUB 2 horizontal text with parenthesized ruby fallback validates and opens. Scrolled-doc vertical mode remains unsupported and is explicitly documented.",
+      "priorEvidence": [
+        "2026-12-05/P15-T09-vertical-ruby.md"
+      ]
+    },
+    {
+      "ordinal": 221,
+      "id": "P15-T11",
+      "title": "Font embedding subsetting and fallback",
+      "previousStatus": "verification_partial",
+      "status": "implementation_complete",
+      "acceptanceEvidence": "Real OFL Noto Devanagari static regular 400/bold 700 fonts were subset with pinned fontTools, zero missing cmap entries, smaller output and exact weight/style mappings. EPUBCheck and Ace pass. Both embedded FontFaces load in EPUB.js and Hindi/Latin text was visually checked at 200% without tofu. Qualified language/shaping approval remains separate.",
+      "priorEvidence": [
+        "2026-12-05/P15-T11-font-bundles.md"
+      ]
+    },
+    {
+      "ordinal": 223,
+      "id": "P15-T13",
+      "title": "Multilingual and parallel-text books",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Bilingual switch announcements and reading order need actual assistive-technology verification.",
+      "priorEvidence": [
+        "2026-12-05/P15-T13-parallel-text.md"
+      ]
+    },
+    {
+      "ordinal": 225,
+      "id": "P15-T15",
+      "title": "Language-specific reader and proofing QA",
+      "previousStatus": "verification_partial",
+      "status": "verification_partial",
+      "remainingVerification": "Qualified native-language proof packs are absent; the user confirmed no reviewer reports are available.",
+      "priorEvidence": [
+        "2026-12-05/P15-T15-native-proof-packs.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,780 @@
+{
+  "observedOn": "2026-12-06",
+  "recordedOn": "2026-12-07",
+  "releaseAuthorized": false,
+  "deploymentVerified": false,
+  "nativeReaderAcceptance": false,
+  "qualifiedLanguageReview": false,
+  "screenReaderRunning": false,
+  "regression": {
+    "passed": 1985,
+    "skipped": 56,
+    "failed": 0,
+    "passedFiles": 209,
+    "skippedFiles": 11
+  },
+  "realOptionalChecks": {
+    "passed": 65,
+    "failed": 0,
+    "files": 10,
+    "log": "epub-partial-closure-real.log"
+  },
+  "build": "next build --webpack passed; TypeScript and standalone preparation passed",
+  "standaloneChecks": {
+    "xsd": "valid accepted, invalid rejected",
+    "math": "MathJax 4.1.3 / Newcm complete-expression and licence check passed",
+    "fontAndAce": {
+      "status": "passed",
+      "standaloneFont": {
+        "version": "4.69.1",
+        "sourceBytes": 4764,
+        "outputBytes": 1540,
+        "missingCount": 0,
+        "shapingVerified": false
+      },
+      "standaloneAce": {
+        "version": "1.4.6",
+        "reportSha256": "56141f3206ae8e333fa820664f03b3e1f87ed8550eeb12d4ea2f9a33111dc4d4",
+        "outcome": "pass"
+      },
+      "nativeReader": "unverified",
+      "releaseAuthorized": false
+    }
+  },
+  "artifacts": {
+    "epub-partial-default": {
+      "artifact": "epub-partial-default.epub",
+      "sha256": "e440685e98d78c9dbbb54679a11f00e9fa253d465b2585fd916428a9d87bf613",
+      "bytes": 3402,
+      "proof": {
+        "edition": "default",
+        "sourceSha256": "54cf6a5e3e069b23f25d50b55a52e39d280f866866970cd6358361de6e4797e2",
+        "standard": {
+          "id": "muenot-standard-epub",
+          "version": "2026.10.30.1",
+          "status": "platform-default",
+          "standards": [
+            "EPUB 3.3",
+            "EPUB Accessibility 1.1",
+            "WCAG 2.2 AA assessment"
+          ],
+          "clientCompliance": "not_applicable",
+          "documentStatus": "not-provided",
+          "policy": "Client guidelines are optional. Standard safety, EPUB and accessibility checks still apply. No conformance is inferred."
+        },
+        "guidelineSha256": "2e86deb8c2fe2697a2be41dbe839b9967e09df03f368ede55860307de381d1fe",
+        "clientCompliance": "not_applicable",
+        "sourceModelSha256": "788fb25f05c2a777f61d7ef02909eecf992812ed34fe7351b604d088255cf4d2",
+        "outputSha256": "e440685e98d78c9dbbb54679a11f00e9fa253d465b2585fd916428a9d87bf613",
+        "epubcheck": {
+          "tool": "epubcheck",
+          "version": "5.3.0",
+          "status": "passed",
+          "outputSha256": "e440685e98d78c9dbbb54679a11f00e9fa253d465b2585fd916428a9d87bf613",
+          "findings": [],
+          "releaseAuthorized": false
+        },
+        "ace": {
+          "tool": "ace",
+          "version": "1.4.6",
+          "outputSha256": "e440685e98d78c9dbbb54679a11f00e9fa253d465b2585fd916428a9d87bf613",
+          "status": "passed",
+          "findings": [],
+          "manualAssessment": "unverified",
+          "releaseAuthorized": false,
+          "rawReport": {
+            "@type": "earl:report",
+            "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+            "dct:title": "Ace Report",
+            "dct:description": "Report on automated accessibility checks for EPUB",
+            "dct:date": "12/6/2026, 3:26:18 PM",
+            "earl:assertedBy": {
+              "@type": "earl:software",
+              "doap:name": "DAISY Ace",
+              "doap:description": "DAISY Accessibility Checker for EPUB",
+              "doap:homepage": "http://daisy.github.io/ace",
+              "doap:created": "2017-07-01",
+              "doap:release": {
+                "doap:revision": "1.4.6"
+              }
+            },
+            "outlines": {
+              "toc": "<ol xmlns=\"http://www.w3.org/1999/xhtml\"><li>Owned default-profile source</li></ol>",
+              "headings": "<ul><li><span class=\"toc-h1\">Owned default-profile source</span><li><span class=\"toc-h1\">Contents</span></li></ul>",
+              "html": "<ol><li></li></ol>"
+            },
+            "data": {},
+            "properties": {
+              "hasManifestFallbacks": false,
+              "hasBindings": false,
+              "hasSVGContentDocuments": false,
+              "hasFormElements": false,
+              "hasMathML": false,
+              "hasPageBreaks": false
+            },
+            "earl:testSubject": {
+              "url": "..\\book.epub",
+              "metadata": {
+                "dc:identifier": "urn:uuid:66666666-6666-4666-8666-666666666666",
+                "dc:title": "Default profile acceptance fixture",
+                "dc:language": "en",
+                "dc:creator": "Owned Muenot verification",
+                "schema:accessMode": "textual",
+                "schema:accessibilityFeature": [
+                  "tableOfContents",
+                  "structuralNavigation"
+                ],
+                "schema:accessModeSufficient": "textual",
+                "schema:accessibilityHazard": "unknown",
+                "schema:accessibilitySummary": "Basic discovery facts describe the generated publication. No accessibility assessment target or conformance certification is asserted. Hazards and native reader/assistive-technology behavior remain unverified.",
+                "rendition:layout": "reflowable",
+                "dcterms:modified": "2026-12-06T00:00:00Z"
+              },
+              "links": {},
+              "epubVersion": "3.0"
+            },
+            "a11y-metadata": {
+              "missing": [
+                "a11y:certifiedBy",
+                "a11y:certifierCredential",
+                "a11y:certifierReport",
+                "dcterms:conformsTo"
+              ],
+              "empty": [],
+              "present": [
+                "schema:accessMode",
+                "schema:accessibilityFeature",
+                "schema:accessibilityHazard",
+                "schema:accessibilitySummary",
+                "schema:accessModeSufficient"
+              ]
+            },
+            "assertions": [
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "/EPUB\\nav.xhtml"
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "EPUB\\package.opf",
+                  "dct:title": "Default profile acceptance fixture"
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "text/b_199f160cb21f2d637a7414e0.xhtml",
+                  "dct:title": "default-source.html"
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "nav.xhtml",
+                  "dct:title": "Contents"
+                }
+              }
+            ],
+            "earl:result": {
+              "earl:outcome": "pass"
+            }
+          },
+          "reportSha256": "303ff551577756aff095be37b3d6c79b283932199410f95c4f41e434f71442fd"
+        },
+        "guidelines": {
+          "tool": "muenot-epub-guideline-checks@1",
+          "outputSha256": "e440685e98d78c9dbbb54679a11f00e9fa253d465b2585fd916428a9d87bf613",
+          "checks": [],
+          "securityFailures": [],
+          "releaseBlocked": false
+        },
+        "security": "owned fixture only; no real scan attestation",
+        "releaseAuthorized": false
+      }
+    },
+    "epub-partial-revised": {
+      "artifact": "epub-partial-revised.epub",
+      "sha256": "cd1298cfa717fa0bfc26da95cbed9b19f7f46c46c41e335924b8586eab0c4819",
+      "bytes": 3404,
+      "proof": {
+        "edition": "revised",
+        "sourceSha256": "54cf6a5e3e069b23f25d50b55a52e39d280f866866970cd6358361de6e4797e2",
+        "standard": {
+          "id": "muenot-standard-epub",
+          "version": "2026.10.30.1",
+          "status": "platform-default",
+          "standards": [
+            "EPUB 3.3",
+            "EPUB Accessibility 1.1",
+            "WCAG 2.2 AA assessment"
+          ],
+          "clientCompliance": "not_applicable",
+          "documentStatus": "not-provided",
+          "policy": "Client guidelines are optional. Standard safety, EPUB and accessibility checks still apply. No conformance is inferred."
+        },
+        "guidelineSha256": "2e86deb8c2fe2697a2be41dbe839b9967e09df03f368ede55860307de381d1fe",
+        "clientCompliance": "not_applicable",
+        "sourceModelSha256": "f8c77b80476c9161e6100aa9db6d9cb6b9d112fc8a698e62eade22ce8bec6605",
+        "outputSha256": "cd1298cfa717fa0bfc26da95cbed9b19f7f46c46c41e335924b8586eab0c4819",
+        "epubcheck": {
+          "tool": "epubcheck",
+          "version": "5.3.0",
+          "status": "passed",
+          "outputSha256": "cd1298cfa717fa0bfc26da95cbed9b19f7f46c46c41e335924b8586eab0c4819",
+          "findings": [],
+          "releaseAuthorized": false
+        },
+        "ace": {
+          "tool": "ace",
+          "version": "1.4.6",
+          "outputSha256": "cd1298cfa717fa0bfc26da95cbed9b19f7f46c46c41e335924b8586eab0c4819",
+          "status": "passed",
+          "findings": [],
+          "manualAssessment": "unverified",
+          "releaseAuthorized": false,
+          "rawReport": {
+            "@type": "earl:report",
+            "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+            "dct:title": "Ace Report",
+            "dct:description": "Report on automated accessibility checks for EPUB",
+            "dct:date": "12/6/2026, 3:26:23 PM",
+            "earl:assertedBy": {
+              "@type": "earl:software",
+              "doap:name": "DAISY Ace",
+              "doap:description": "DAISY Accessibility Checker for EPUB",
+              "doap:homepage": "http://daisy.github.io/ace",
+              "doap:created": "2017-07-01",
+              "doap:release": {
+                "doap:revision": "1.4.6"
+              }
+            },
+            "outlines": {
+              "toc": "<ol xmlns=\"http://www.w3.org/1999/xhtml\"><li>Owned default-profile source</li></ol>",
+              "headings": "<ul><li><span class=\"toc-h1\">Owned default-profile source</span><li><span class=\"toc-h1\">Contents</span></li></ul>",
+              "html": "<ol><li></li></ol>"
+            },
+            "data": {},
+            "properties": {
+              "hasManifestFallbacks": false,
+              "hasBindings": false,
+              "hasSVGContentDocuments": false,
+              "hasFormElements": false,
+              "hasMathML": false,
+              "hasPageBreaks": false
+            },
+            "earl:testSubject": {
+              "url": "..\\book.epub",
+              "metadata": {
+                "dc:identifier": "urn:uuid:66666666-6666-4666-8666-666666666666",
+                "dc:title": "Default profile acceptance fixture",
+                "dc:language": "en",
+                "dc:creator": "Owned Muenot verification",
+                "schema:accessMode": "textual",
+                "schema:accessibilityFeature": [
+                  "tableOfContents",
+                  "structuralNavigation"
+                ],
+                "schema:accessModeSufficient": "textual",
+                "schema:accessibilityHazard": "unknown",
+                "schema:accessibilitySummary": "Basic discovery facts describe the generated publication. No accessibility assessment target or conformance certification is asserted. Hazards and native reader/assistive-technology behavior remain unverified.",
+                "rendition:layout": "reflowable",
+                "dcterms:modified": "2026-12-06T00:00:00Z"
+              },
+              "links": {},
+              "epubVersion": "3.0"
+            },
+            "a11y-metadata": {
+              "missing": [
+                "a11y:certifiedBy",
+                "a11y:certifierCredential",
+                "a11y:certifierReport",
+                "dcterms:conformsTo"
+              ],
+              "empty": [],
+              "present": [
+                "schema:accessMode",
+                "schema:accessibilityFeature",
+                "schema:accessibilityHazard",
+                "schema:accessibilitySummary",
+                "schema:accessModeSufficient"
+              ]
+            },
+            "assertions": [
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "/EPUB\\nav.xhtml"
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "EPUB\\package.opf",
+                  "dct:title": "Default profile acceptance fixture"
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "text/b_199f160cb21f2d637a7414e0.xhtml",
+                  "dct:title": "default-source.html"
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "nav.xhtml",
+                  "dct:title": "Contents"
+                }
+              }
+            ],
+            "earl:result": {
+              "earl:outcome": "pass"
+            }
+          },
+          "reportSha256": "332b6a5d3dd4869391026f2e115c7dd9b562394e94d5fbf2e2d27262ee752041"
+        },
+        "guidelines": {
+          "tool": "muenot-epub-guideline-checks@1",
+          "outputSha256": "cd1298cfa717fa0bfc26da95cbed9b19f7f46c46c41e335924b8586eab0c4819",
+          "checks": [],
+          "securityFailures": [],
+          "releaseBlocked": false
+        },
+        "security": "owned fixture only; no real scan attestation",
+        "releaseAuthorized": false
+      }
+    },
+    "epub-partial-real-font": {
+      "artifact": "epub-partial-real-font.epub",
+      "sha256": "6e18f7c7c716b37c56a42a996a6f5f0c479640d1f66c88cffb52a6a46bda0021",
+      "bytes": 24101,
+      "proof": {
+        "outputSha256": "6e18f7c7c716b37c56a42a996a6f5f0c479640d1f66c88cffb52a6a46bda0021",
+        "validator": {
+          "tool": "epubcheck",
+          "version": "5.3.0",
+          "status": "passed",
+          "outputSha256": "6e18f7c7c716b37c56a42a996a6f5f0c479640d1f66c88cffb52a6a46bda0021",
+          "findings": [],
+          "releaseAuthorized": false
+        },
+        "ace": {
+          "tool": "ace",
+          "version": "1.4.6",
+          "outputSha256": "6e18f7c7c716b37c56a42a996a6f5f0c479640d1f66c88cffb52a6a46bda0021",
+          "status": "passed",
+          "findings": [],
+          "manualAssessment": "unverified",
+          "releaseAuthorized": false,
+          "rawReport": {
+            "@type": "earl:report",
+            "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+            "dct:title": "Ace Report",
+            "dct:description": "Report on automated accessibility checks for EPUB",
+            "dct:date": "12/6/2026, 3:26:34 PM",
+            "earl:assertedBy": {
+              "@type": "earl:software",
+              "doap:name": "DAISY Ace",
+              "doap:description": "DAISY Accessibility Checker for EPUB",
+              "doap:homepage": "http://daisy.github.io/ace",
+              "doap:created": "2017-07-01",
+              "doap:release": {
+                "doap:revision": "1.4.6"
+              }
+            },
+            "outlines": {
+              "toc": "<ol xmlns=\"http://www.w3.org/1999/xhtml\"><li>Source</li></ol>",
+              "headings": "<ul><li><span class=\"toc-h1\">Source</span><li><span class=\"toc-h1\">Publication font permissions</span><ul><li><span class=\"toc-h2\">sans-serif 400 normal</span><li><span class=\"toc-h2\">sans-serif 700 normal</span></li></ul></li><li><span class=\"toc-h1\">Contents</span><ul><li><span class=\"toc-h2\">Supplemental resources</span></li></ul></li></ul>",
+              "html": "<ol><li></li></ol>"
+            },
+            "data": {},
+            "properties": {
+              "hasManifestFallbacks": false,
+              "hasBindings": false,
+              "hasSVGContentDocuments": false,
+              "hasFormElements": false,
+              "hasMathML": false,
+              "hasPageBreaks": false
+            },
+            "earl:testSubject": {
+              "url": "..\\book.epub",
+              "metadata": {
+                "dc:identifier": "urn:uuid:dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+                "dc:title": "Muenot font proof",
+                "dc:language": "hi",
+                "schema:accessMode": "textual",
+                "schema:accessibilityFeature": [
+                  "tableOfContents",
+                  "structuralNavigation"
+                ],
+                "schema:accessModeSufficient": "textual",
+                "schema:accessibilityHazard": "unknown",
+                "schema:accessibilitySummary": "Basic discovery facts describe the generated publication. No accessibility assessment target or conformance certification is asserted. Hazards and native reader/assistive-technology behavior remain unverified.",
+                "rendition:layout": "reflowable",
+                "dcterms:modified": "2026-12-05T00:00:00Z"
+              },
+              "links": {},
+              "epubVersion": "3.0"
+            },
+            "a11y-metadata": {
+              "missing": [
+                "a11y:certifiedBy",
+                "a11y:certifierCredential",
+                "a11y:certifierReport",
+                "dcterms:conformsTo"
+              ],
+              "empty": [],
+              "present": [
+                "schema:accessMode",
+                "schema:accessibilityFeature",
+                "schema:accessibilityHazard",
+                "schema:accessibilitySummary",
+                "schema:accessModeSufficient"
+              ]
+            },
+            "assertions": [
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "/EPUB\\nav.xhtml"
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "EPUB\\package.opf",
+                  "dct:title": "Muenot font proof"
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "text/b_cad407da03f3f367dd3867af.xhtml",
+                  "dct:title": "language.txt"
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "font-licences.xhtml",
+                  "dct:title": "Publication font permissions"
+                }
+              },
+              {
+                "@type": "earl:assertion",
+                "earl:result": {
+                  "earl:outcome": "pass"
+                },
+                "assertions": [],
+                "earl:testSubject": {
+                  "url": "nav.xhtml",
+                  "dct:title": "Contents"
+                }
+              }
+            ],
+            "earl:result": {
+              "earl:outcome": "pass"
+            }
+          },
+          "reportSha256": "ae27dafb47a683514738c9121bd8be6d4270eb357979b2649975fb4b3489d66f"
+        },
+        "fonts": [
+          {
+            "family": "Noto Sans Devanagari",
+            "style": "Regular",
+            "mediaType": "font/ttf",
+            "weight": 400,
+            "italic": false,
+            "fsType": 0,
+            "subset": true,
+            "sourceBytes": 218236,
+            "outputBytes": 16964,
+            "sourceGlyphs": 1117,
+            "outputGlyphs": 90,
+            "missingCodePoints": [],
+            "missingCount": 0,
+            "coveredCodePoints": [
+              32,
+              45,
+              46,
+              49,
+              50,
+              51,
+              52,
+              56,
+              58,
+              77,
+              83,
+              97,
+              99,
+              100,
+              101,
+              102,
+              104,
+              105,
+              110,
+              111,
+              112,
+              114,
+              116,
+              117,
+              233,
+              2325,
+              2332,
+              2334,
+              2340,
+              2344,
+              2349,
+              2350,
+              2352,
+              2359,
+              2360,
+              2366,
+              2375,
+              2381,
+              2404
+            ],
+            "sourceTables": [
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "GlyphOrder",
+              "OS/2",
+              "STAT",
+              "cmap",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ],
+            "outputTables": [
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "GlyphOrder",
+              "OS/2",
+              "STAT",
+              "cmap",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ],
+            "tool": "fontTools",
+            "version": "4.69.1",
+            "shapingVerified": false,
+            "sourceSha256": "c08b31cb15937175a62a2ad3a2659b78a0330395213f0e9c424b3b0c3635336a",
+            "outputSha256": "73830d375382a55a8c034b616abb26aa5cbd8e20267306cc1da82a5e7a052bcc"
+          },
+          {
+            "family": "Noto Sans Devanagari",
+            "style": "Regular",
+            "mediaType": "font/ttf",
+            "weight": 700,
+            "italic": false,
+            "fsType": 0,
+            "subset": true,
+            "sourceBytes": 218828,
+            "outputBytes": 17004,
+            "sourceGlyphs": 1117,
+            "outputGlyphs": 90,
+            "missingCodePoints": [],
+            "missingCount": 0,
+            "coveredCodePoints": [
+              32,
+              45,
+              46,
+              49,
+              50,
+              51,
+              52,
+              56,
+              58,
+              77,
+              83,
+              97,
+              99,
+              100,
+              101,
+              102,
+              104,
+              105,
+              110,
+              111,
+              112,
+              114,
+              116,
+              117,
+              233,
+              2325,
+              2332,
+              2334,
+              2340,
+              2344,
+              2349,
+              2350,
+              2352,
+              2359,
+              2360,
+              2366,
+              2375,
+              2381,
+              2404
+            ],
+            "sourceTables": [
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "GlyphOrder",
+              "OS/2",
+              "STAT",
+              "cmap",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ],
+            "outputTables": [
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "GlyphOrder",
+              "OS/2",
+              "STAT",
+              "cmap",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ],
+            "tool": "fontTools",
+            "version": "4.69.1",
+            "shapingVerified": false,
+            "sourceSha256": "2cd67f7d33c6c048ea3bff04783130bc4781ace7f65797c4a6ef0a875453bec9",
+            "outputSha256": "731bdd983b5b574112d6aa7225deb35c4d9186dafc2b614c7677c744562c0ee5"
+          }
+        ],
+        "licenceSha256": "41221cfdd268fa8e338829cccec0526e0200a0ce9e0bc3c627254c12a99d3a98",
+        "nativeShapingProof": false,
+        "releaseAuthorized": false
+      }
+    },
+    "epub-partial-ruby-legacy": {
+      "artifact": "epub-partial-ruby-legacy.epub",
+      "sha256": "8f67e6bb851d0f23505eb729b59605348d6de83d3370fed95c9d82b3facf2f93",
+      "bytes": 3124,
+      "proof": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "8f67e6bb851d0f23505eb729b59605348d6de83d3370fed95c9d82b3facf2f93",
+        "findings": [],
+        "releaseAuthorized": false
+      }
+    },
+    "epub-phase15-vertical": {
+      "artifact": "epub-phase15-vertical.epub",
+      "sha256": "312355207d3738deed3d408ae2ca4028fc4bf50adf805c1cf4205ebed0ee304d",
+      "bytes": 3573,
+      "proof": {
+        "tool": "epubcheck",
+        "version": "5.3.0",
+        "status": "passed",
+        "outputSha256": "312355207d3738deed3d408ae2ca4028fc4bf50adf805c1cf4205ebed0ee304d",
+        "findings": [],
+        "releaseAuthorized": false
+      }
+    }
+  },
+  "reader": {
+    "engine": "EPUB.js 0.3.93",
+    "source": "https://github.com/futurepress/epub.js",
+    "scriptsEnabled": false,
+    "nativeThoriumAcceptance": false,
+    "observations": {
+      "legacy": "Actual simple/complex EPUB2 OPF and NCX opened; source chapters, table, note labels, readable math fallback and two 1px fixture images loaded. Spoken labels/focus return not tested.",
+      "reflow": "Five genre archives at 320px/400%: fiction 320/320; nonfiction 320/320; textbook 320/320; figure-rich 305/305; accessible 320/320 body client/scroll widths. Figure-rich images naturalWidth=800, nonfiction/textbook fixture images=1. Outer reader chrome had a 15px scrollbar overflow.",
+      "fonts": "Actual 400/700 FontFaces loaded; computed epub-sans-serif; Hindi/Latin source visible at 200%, body client/scroll widths 950/950. No qualified native shaping signoff.",
+      "vertical": "Paginated: vertical-rl, body ltr, OPF RTL progression; ruby Kanji/Kana visible top-right. Scrolled-doc produced zero-height iframe and is unsupported. Horizontal EPUB2 ruby fallback visibly retains parenthesized reading.",
+      "revised": "Original exact source 123 and revised exact source 456 each opened; original bytes and QA retained.",
+      "mixed": "Fixed/mixed fixture remains partial: reader rewrites viewport; body 950/1861 client/scroll widths; capable native reader proof required.",
+      "scholarly": "Earlier reader observation used a stale pre-fix CSP archive and is excluded from acceptance. Math/science reader tasks remain partial."
+    }
+  }
+}
