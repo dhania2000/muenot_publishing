@@ -15,6 +15,7 @@ import {
 import { getPdfHeader } from "@/components/publishing/conversion/pdf/pdf-header-config"
 import { PdfOverview } from "@/components/publishing/conversion/pdf/pdf-overview"
 import { EpubOverview } from "@/components/publishing/conversion/epub/epub-overview"
+import { EpubStudio } from "@/components/publishing/conversion/epub/studio/epub-studio"
 import { PdfSectionPage } from "@/components/publishing/conversion/pdf/pdf-section-page"
 import { CONVERSION_MODULES, CONVERSION_SHARED_PAGES, getConversionModule, getSharedPage } from "@/lib/conversion-modules"
 
@@ -74,6 +75,9 @@ export default async function ConversionSubmodulePage({ params }: { params: Prom
   const service = conversionModule!
   const epubSession=service.slug==="epub"?await getSession():null
   if(service.slug==="epub"&&!epubSession)redirect("/login")
+  if (service.slug === "epub") {
+    return <EpubStudio slug="" actorScope={`${epubSession!.tenantId}:${epubSession!.userId}`} />
+  }
 
   if (service.slug === "pdf") {
     return (

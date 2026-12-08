@@ -4,6 +4,7 @@ import { getSession } from "@/lib/auth"
 import { EpubPlanner } from "@/components/publishing/conversion/epub/epub-planner"
 import Link from "next/link"
 import {EpubWorkbench} from "@/components/publishing/conversion/epub/epub-workbench"
+import { EpubStudio } from "@/components/publishing/conversion/epub/studio/epub-studio"
 import { EpubRequirements } from "@/components/publishing/conversion/epub/epub-requirements"
 import { guardBusinessLine } from "@/components/business-line/business-line-landing"
 import { PageHeader } from "@/components/enterprise/page-header"
@@ -48,6 +49,10 @@ export default async function ConversionInternalPage({ params }: { params: Promi
   const { Icon } = await guardBusinessLine("publishing")
   const epubSession = conversionModule.slug === "epub" ? await getSession() : null
   if (conversionModule.slug === "epub" && !epubSession) redirect("/login")
+
+  if (conversionModule.slug === "epub") {
+    return <EpubStudio slug={conversionPage.slug} actorScope={`${epubSession!.tenantId}:${epubSession!.userId}`} />
+  }
 
   if (conversionModule.slug === "pdf") {
     if (conversionPage.slug === "workspace") {

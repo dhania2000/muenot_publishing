@@ -179,6 +179,9 @@ export const CONVERSION_MODULES: ConversionModule[] = [
       "ePub Validation",
       "Reader Preview",
       "History",
+      "Export & Delivery",
+      "Client Book Orders",
+      "Guideline Library",
     ),
   },
   {
